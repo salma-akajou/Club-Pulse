@@ -316,7 +316,7 @@ Le projet est développé en suivant les phases ci-dessous, dans l’ordre. Chaq
 | Phase | Livrable | Dossier | Statut |
 |---|---|---|---|
 | 1. Analyse des besoins | Tableau des besoins priorisés selon la méthode MoSCoW | `Analyse/` | Fait |
-| 2. Conception des données | Dictionnaire des données, MCD et MLD en notation Merise | `Conception/` | À faire |
+| 2. Conception des données | Dictionnaire des données, MCD et MLD en notation Merise | `Conception/` | Fait |
 | 3. Maquettage | Maquettes des pages principales et versions statiques HTML/CSS/Bootstrap | `Maquettes/` et `Conception/maquettes/` | À faire |
 | 4. Création de la base de données | Scripts SQL de création des tables et d’insertion des données de test à partir du MLD | `app/base_de_donnees/` | À faire |
 | 5. Développement | Code PHP MVC, accès aux données avec PDO et vues HTML/CSS/Bootstrap/JavaScript | `app/` | À faire |
