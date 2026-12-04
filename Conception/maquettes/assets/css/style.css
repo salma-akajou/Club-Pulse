@@ -1903,3 +1903,335 @@ button:focus-visible {
     font-size: 25px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — DEMANDE D’ADHÉSION
+   Complète les styles de .activities-page
+================================================== */
+
+/* Fil d’Ariane */
+
+.adhesion-page .cp-adhesion-breadcrumb {
+  padding: 17px 0;
+  background: var(--cp-light);
+}
+
+.adhesion-page .cp-adhesion-breadcrumb .cp-breadcrumb {
+  margin: 0;
+}
+
+/* Introduction */
+
+.adhesion-page .cp-adhesion-intro {
+  padding: 38px 0 35px;
+}
+
+.adhesion-page .cp-adhesion-intro .cp-eyebrow {
+  letter-spacing: 0.8px;
+}
+
+.adhesion-page .cp-adhesion-intro .cp-page-title {
+  font-size: clamp(43px, 5.8vw, 73px);
+}
+
+.adhesion-page .cp-adhesion-intro .cp-intro-text {
+  max-width: 950px;
+}
+
+/* Contenu principal */
+
+.adhesion-page .cp-adhesion-section {
+  padding-bottom: 48px;
+}
+
+/* Photo et présentation */
+
+.adhesion-page .cp-adhesion-visual {
+  height: 355px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.adhesion-page .cp-adhesion-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.adhesion-page .cp-adhesion-presentation {
+  padding: 22px 3px 0;
+}
+
+.adhesion-page .cp-adhesion-presentation h2 {
+  margin: 0 0 10px;
+  color: var(--cp-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(32px, 3.5vw, 45px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.adhesion-page .cp-adhesion-presentation p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Encadré explicatif */
+
+.adhesion-page .cp-adhesion-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 25px;
+  padding: 21px;
+  border-radius: 13px;
+  background: var(--cp-light);
+}
+
+.adhesion-page .cp-adhesion-info > svg {
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  color: var(--cp-orange);
+}
+
+.adhesion-page .cp-adhesion-info h3 {
+  margin: 0 0 8px;
+  color: var(--cp-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.adhesion-page .cp-adhesion-info p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Carte du formulaire */
+
+.adhesion-page .cp-adhesion-card {
+  padding: 30px;
+  border: 1px solid var(--cp-border);
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.adhesion-page .cp-adhesion-card > h2 {
+  margin: 0 0 10px;
+  color: var(--cp-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(29px, 3.3vw, 41px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.adhesion-page .cp-adhesion-required {
+  margin: 0 0 27px;
+  font-size: 14px;
+}
+
+.adhesion-page .cp-adhesion-required span,
+.adhesion-page .form-label span {
+  color: var(--cp-orange);
+  font-weight: 700;
+}
+
+/* Champs */
+
+.adhesion-page .cp-adhesion-card .form-label {
+  margin-bottom: 8px;
+  color: var(--cp-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.adhesion-page .cp-adhesion-card .form-control,
+.adhesion-page .cp-adhesion-card .form-select {
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1px solid #cbd1dc;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--cp-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.adhesion-page .cp-adhesion-card .form-select {
+  padding-right: 38px;
+}
+
+.adhesion-page .cp-adhesion-card .form-control::placeholder {
+  color: #7b8393;
+  opacity: 1;
+}
+
+.adhesion-page .cp-adhesion-card .form-control:focus,
+.adhesion-page .cp-adhesion-card .form-select:focus {
+  border-color: var(--cp-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+.adhesion-page .cp-adhesion-hint {
+  margin: 9px 0 0;
+  color: var(--cp-muted);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* Envoi */
+
+.adhesion-page .cp-adhesion-submit {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 28px;
+  font-size: 16px;
+}
+
+.adhesion-page .cp-adhesion-note {
+  margin: 15px 0 0;
+  color: var(--cp-muted);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.adhesion-page .cp-adhesion-demo {
+  margin: 18px 0 0;
+  padding: 13px 15px;
+  border: 1px solid var(--cp-border);
+  border-radius: 8px;
+  background: var(--cp-light);
+  color: var(--cp-navy);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Tablettes */
+
+@media (max-width: 1199.98px) {
+  .adhesion-page .cp-adhesion-card {
+    padding: 25px;
+  }
+
+  .adhesion-page .cp-adhesion-visual {
+    height: 330px;
+  }
+
+  .adhesion-page .cp-adhesion-presentation p {
+    font-size: 16px;
+  }
+
+  .adhesion-page .cp-adhesion-info {
+    padding: 19px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .adhesion-page .cp-adhesion-intro {
+    padding: 30px 0;
+  }
+
+  .adhesion-page .cp-adhesion-visual {
+    height: 340px;
+  }
+
+  .adhesion-page .cp-adhesion-presentation h2 {
+    font-size: 39px;
+  }
+
+  .adhesion-page .cp-adhesion-info {
+    margin-top: 20px;
+  }
+
+  .adhesion-page .cp-adhesion-card {
+    padding: 30px;
+  }
+
+  .adhesion-page .cp-adhesion-card > h2 {
+    font-size: 38px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .adhesion-page .cp-adhesion-breadcrumb {
+    padding: 14px 0;
+  }
+
+  .adhesion-page .cp-adhesion-intro {
+    padding: 27px 0;
+  }
+
+  .adhesion-page .cp-adhesion-intro .cp-eyebrow {
+    font-size: 18px;
+  }
+
+  .adhesion-page .cp-adhesion-intro .cp-page-title {
+    font-size: 44px;
+  }
+
+  .adhesion-page .cp-adhesion-visual {
+    height: 275px;
+  }
+
+  .adhesion-page .cp-adhesion-presentation {
+    padding-top: 20px;
+  }
+
+  .adhesion-page .cp-adhesion-presentation h2 {
+    font-size: 35px;
+  }
+
+  .adhesion-page .cp-adhesion-presentation p {
+    font-size: 15px;
+  }
+
+  .adhesion-page .cp-adhesion-info {
+    padding: 18px;
+  }
+
+  .adhesion-page .cp-adhesion-info h3 {
+    font-size: 16px;
+  }
+
+  .adhesion-page .cp-adhesion-info p {
+    font-size: 13px;
+  }
+
+  .adhesion-page .cp-adhesion-card {
+    padding: 23px 19px;
+    border-radius: 13px;
+  }
+
+  .adhesion-page .cp-adhesion-card > h2 {
+    font-size: 32px;
+  }
+
+  .adhesion-page .cp-adhesion-required {
+    margin-bottom: 23px;
+    font-size: 13px;
+  }
+
+  .adhesion-page .cp-adhesion-submit {
+    font-size: 15px;
+  }
+
+  .adhesion-page .cp-adhesion-section {
+    padding-bottom: 32px;
+  }
+}

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Demande d’adhésion — Club Pulse</title>
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="activities-page adhesion-page">
+
+  <!-- NAVIGATION -->
+  <header class="cp-header">
+    <nav
+      class="navbar navbar-expand-lg cp-navbar"
+      aria-label="Navigation principale"
+    >
+      <div class="container">
+
+        <a
+          class="cp-brand"
+          href="accueil.html"
+          aria-label="Club Pulse — Accueil"
+        >
+          <svg
+            class="cp-brand-icon"
+            viewBox="0 0 48 48"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle cx="30" cy="8" r="4" fill="currentColor"/>
+
+            <path
+              d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+              stroke="currentColor"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+
+          <span>CLUB PULSE</span>
+        </a>
+
+        <button
+          class="navbar-toggler cp-menu-toggle"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navigationPublique"
+          aria-controls="navigationPublique"
+          aria-expanded="false"
+          aria-label="Afficher le menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navigationPublique">
+
+          <ul class="navbar-nav mx-auto cp-nav-links">
+            <li class="nav-item">
+              <a class="nav-link" href="accueil.html">Accueil</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="activites.html">Activités</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="annonces.html">Annonces</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="a-propos.html">À propos</a>
+            </li>
+          </ul>
+
+          <div class="cp-nav-actions">
+            <a
+              href="connexion.html"
+              class="cp-button cp-button-outline"
+            >
+              Connexion
+            </a>
+
+            <a
+              href="adhesion.html"
+              class="cp-button cp-button-orange"
+              aria-current="page"
+            >
+              Rejoindre le club
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- FIL D’ARIANE -->
+    <div class="cp-adhesion-breadcrumb">
+      <div class="container">
+        <nav aria-label="Fil d’Ariane">
+          <ol class="cp-breadcrumb">
+            <li>
+              <a href="accueil.html">Accueil</a>
+            </li>
+
+            <li aria-current="page">
+              Demande d’adhésion
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- INTRODUCTION -->
+    <section
+      class="cp-adhesion-intro"
+      aria-labelledby="titre-page"
+    >
+      <div class="container">
+
+        <p class="cp-eyebrow">
+          Le premier pas commence ici
+        </p>
+
+        <h1 id="titre-page" class="cp-page-title">
+          Rejoignez le mouvement.
+        </h1>
+
+        <p class="cp-intro-text">
+          Envoyez votre demande et partagez votre passion du sport
+          avec Club Pulse.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- PRÉSENTATION ET FORMULAIRE -->
+    <section
+      class="cp-adhesion-section"
+      aria-label="Faire une demande d’adhésion"
+    >
+      <div class="container">
+        <div class="row g-4">
+
+          <!-- COLONNE GAUCHE -->
+          <div class="col-lg-5">
+
+            <div class="cp-adhesion-visual">
+              <img
+                src="../assets/images/hero-club.png"
+                alt="Des membres du club partagent un moment convivial sur un terrain de sport"
+                width="720"
+                height="480"
+              >
+            </div>
+
+            <div class="cp-adhesion-presentation">
+              <h2>Le sport, ensemble.</h2>
+
+              <p>
+                Une équipe, de l’énergie et le plaisir
+                de progresser à votre rythme.
+              </p>
+            </div>
+
+            <aside
+              class="cp-adhesion-info"
+              aria-labelledby="titre-apres-demande"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 11v6"/>
+                <circle
+                  cx="12"
+                  cy="7.5"
+                  r="1"
+                  fill="currentColor"
+                  stroke="none"
+                />
+              </svg>
+
+              <div>
+                <h3 id="titre-apres-demande">
+                  Et après votre demande ?
+                </h3>
+
+                <p>
+                  L’administration étudie votre demande.
+                  Après acceptation, votre compte est créé
+                  et un groupe vous est attribué.
+                </p>
+              </div>
+            </aside>
+
+          </div>
+
+          <!-- COLONNE DROITE -->
+          <div class="col-lg-7">
+
+            <div class="cp-adhesion-card">
+
+              <h2>Votre demande d’adhésion</h2>
+
+              <p class="cp-adhesion-required">
+                Les champs marqués d’un
+                <span aria-hidden="true">*</span>
+                sont obligatoires.
+              </p>
+
+              <!-- Maquette : aucun enregistrement pour le moment -->
+              <form id="formAdhesion">
+
+                <div class="row g-3">
+
+                  <!-- NOM -->
+                  <div class="col-sm-6">
+                    <label class="form-label" for="nom">
+                      Nom
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="nom"
+                      name="nom"
+                      placeholder="Votre nom"
+                      autocomplete="family-name"
+                      required
+                    >
+                  </div>
+
+                  <!-- PRÉNOM -->
+                  <div class="col-sm-6">
+                    <label class="form-label" for="prenom">
+                      Prénom
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="prenom"
+                      name="prenom"
+                      placeholder="Votre prénom"
+                      autocomplete="given-name"
+                      required
+                    >
+                  </div>
+
+                  <!-- EMAIL -->
+                  <div class="col-12">
+                    <label class="form-label" for="email">
+                      Adresse e-mail
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      placeholder="vous@exemple.fr"
+                      autocomplete="email"
+                      required
+                    >
+                  </div>
+
+                  <!-- TÉLÉPHONE -->
+                  <div class="col-12">
+                    <label class="form-label" for="telephone">
+                      Téléphone
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="telephone"
+                      name="telephone"
+                      placeholder="Votre numéro de téléphone"
+                      autocomplete="tel"
+                      required
+                    >
+                  </div>
+
+                  <!-- ACTIVITÉ -->
+                  <div class="col-12">
+                    <label class="form-label" for="activite">
+                      Activité souhaitée
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <select
+                      class="form-select"
+                      id="activite"
+                      name="id_activite"
+                      aria-describedby="aide-activite"
+                      required
+                    >
+                      <option value="" selected disabled>
+                        Choisissez une activité
+                      </option>
+
+                      <option value="1">Fitness</option>
+                      <option value="2">Football</option>
+                      <option value="3">Basketball</option>
+                    </select>
+
+                    <p id="aide-activite" class="cp-adhesion-hint">
+                      Le groupe sera attribué par l’administration.
+                    </p>
+                  </div>
+
+                </div>
+
+                <button
+                  type="submit"
+                  class="cp-button cp-button-orange cp-adhesion-submit"
+                >
+                  Envoyer ma demande
+                  <span aria-hidden="true">→</span>
+                </button>
+
+                <p class="cp-adhesion-note">
+                  L’envoi de cette demande ne crée pas encore de compte.
+                </p>
+
+                <!-- Message réservé à cette maquette -->
+                <p
+                  id="messageMaquette"
+                  class="cp-adhesion-demo"
+                  role="status"
+                  hidden
+                >
+                  Aperçu uniquement : aucune demande n’a été envoyée.
+                  L’enregistrement sera ajouté avec PHP.
+                </p>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="cp-footer">
+    <div class="container">
+
+      <div class="row gy-4 cp-footer-main">
+
+        <div class="col-lg-4 col-sm-6">
+          <a
+            class="cp-brand cp-footer-brand"
+            href="accueil.html"
+            aria-label="Club Pulse — Accueil"
+          >
+            <svg
+              class="cp-brand-icon"
+              viewBox="0 0 48 48"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="30" cy="8" r="4" fill="currentColor"/>
+
+              <path
+                d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+                stroke="currentColor"
+                stroke-width="5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+
+            <span>CLUB PULSE</span>
+          </a>
+
+          <p class="cp-footer-tagline">Le sport, ensemble.</p>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h2 class="cp-footer-title">Explorer</h2>
+
+          <ul class="cp-footer-links">
+            <li><a href="accueil.html">Accueil</a></li>
+            <li><a href="activites.html">Nos activités</a></li>
+            <li><a href="annonces.html">Annonces</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h2 class="cp-footer-title">Le club</h2>
+
+          <ul class="cp-footer-links">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="adhesion.html">Demande d’adhésion</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-sm-6">
+          <h2 class="cp-footer-title">Mon espace</h2>
+
+          <ul class="cp-footer-links">
+            <li><a href="connexion.html">Connexion</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="cp-footer-bottom">
+        <p>© Club Pulse.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Menu mobile -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Présélection de l’activité depuis la page de détail.
+    // Exemple : adhesion.html?activite=1
+    const parametres = new URLSearchParams(window.location.search);
+    const activiteChoisie = parametres.get("activite");
+    const listeActivites = document.getElementById("activite");
+
+    if (["1", "2", "3"].includes(activiteChoisie)) {
+      listeActivites.value = activiteChoisie;
+    }
+
+    // Maquette uniquement : empêche un véritable envoi du formulaire.
+    document.getElementById("formAdhesion").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("messageMaquette").hidden = false;
+    });
+  </script>
+
+</body>
+</html>
