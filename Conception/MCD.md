@@ -9,7 +9,7 @@ Ce document décrit les entités de l'application, leurs propriétés, ainsi que
 | ACTIVITE | id_activite | nom, description, image |
 | GROUPE | id_groupe | nom |
 | UTILISATEUR | id_utilisateur | nom, prenom, email, telephone, mot_de_passe, role, est_actif, date_creation |
-| DEMANDE_ADHESION | id_demande | nom, prenom, email, telephone, statut, motif_refus, date_demande, date_traitement |
+| DEMANDE_ADHESION | id_demande | nom, prenom, email, telephone, mot_de_passe, statut, motif_refus, date_demande, date_traitement |
 | ENTRAINEMENT | id_entrainement | date_seance, heure_debut, heure_fin, lieu, nom_entraineur, statut |
 | COTISATION | id_cotisation | periode, montant, date_echeance, statut, date_paiement |
 | ANNONCE | id_annonce | titre, contenu, date_publication, visibilite |
@@ -26,7 +26,7 @@ La cardinalité notée à côté d'une entité indique, pour une occurrence de c
 | DOIT | UTILISATEUR (0,n) | COTISATION (1,1) | - | Un utilisateur doit 0 à n cotisations ; une cotisation concerne exactement 1 membre. Seuls les utilisateurs de rôle membre participent à cette association. |
 | CONCERNE | ACTIVITE (0,n) | DEMANDE_ADHESION (1,1) | - | Une activité est visée par 0 à n demandes d'adhésion ; une demande concerne exactement 1 activité. |
 | TRAITE | UTILISATEUR (0,n) | DEMANDE_ADHESION (0,1) | - | Un utilisateur traite 0 à n demandes ; une demande est traitée par 0 ou 1 utilisateur (0 tant qu'elle est en attente). Le traitant doit avoir le rôle administrateur. |
-| CREE | DEMANDE_ADHESION (0,1) | UTILISATEUR (0,1) | - | Une demande crée 0 ou 1 compte utilisateur ; un utilisateur provient de 0 ou 1 demande. Seuls les comptes membres proviennent d'une demande ; les comptes administrateurs n'en ont pas. |
+| CREE | DEMANDE_ADHESION (0,1) | UTILISATEUR (0,1) | - | Une demande crée 0 ou 1 compte utilisateur ; un utilisateur provient de 0 ou 1 demande. Seuls les comptes membres proviennent d'une demande ; les comptes administrateurs n'en ont pas. Le mot de passe choisi lors de la demande est repris tel quel pour le compte créé. |
 
 ## Contraintes d'intégrité
 
@@ -35,6 +35,7 @@ La cardinalité notée à côté d'une entité indique, pour une occurrence de c
 - Seul un utilisateur de rôle administrateur peut participer à l'association TRAITE ou être rattaché à une DEMANDE_ADHESION comme traitant.
 - Statut « en attente » ⇒ traitant, date_traitement et motif_refus nuls. Statut « acceptée » ou « refusée » ⇒ traitant et date_traitement obligatoires. Statut « refusée » ⇒ motif_refus obligatoire ; statut « acceptée » ⇒ motif_refus nul.
 - Une demande « acceptée » ne peut être à l'origine que d'un seul compte utilisateur (association CREE à cardinalité maximale 1 des deux côtés).
+- Le demandeur choisit son mot de passe dès l'envoi de la demande, mais ne peut se connecter qu'une fois celle-ci acceptée.
 - Un compte désactivé ne peut plus se connecter ; ses données sont conservées.
 - L'heure de fin d'un entraînement doit être postérieure à l'heure de début ; deux entraînements d'un même groupe ne peuvent pas se chevaucher.
 - Une séance annulée reste identifiable dans le planning (statut « annulé », pas de suppression).

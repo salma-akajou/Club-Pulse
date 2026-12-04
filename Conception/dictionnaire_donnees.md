@@ -38,6 +38,7 @@ Ce dictionnaire décrit, pour chaque entité de l'application (Activité, Groupe
 Règles de gestion :
 - id_groupe et id_demande ne sont renseignés que pour les utilisateurs de rôle membre ; un compte administrateur n'a ni groupe, ni demande d'origine.
 - id_demande référence une demande au statut « acceptée » ; une même demande ne peut être rattachée qu'à un seul compte.
+- Lors de l'acceptation d'une demande, mot_de_passe reprend la valeur saisie par le demandeur dans DEMANDE_ADHESION.mot_de_passe.
 
 ## DEMANDE_ADHESION
 
@@ -48,6 +49,7 @@ Règles de gestion :
 | prenom | Texte | 50 | Non nul | Prénom du demandeur |
 | email | Texte | 100 | Non nul | Adresse e-mail du demandeur |
 | telephone | Texte | 20 | Non nul | Numéro de téléphone du demandeur |
+| mot_de_passe | Texte | 255 | Non nul, au moins 8 caractères | Mot de passe haché, choisi par le demandeur |
 | statut | Enuméré | - | Non nul (en attente / acceptée / refusée) | Statut de traitement de la demande |
 | motif_refus | Texte long | - | Nul | Motif renseigné par l'administrateur en cas de refus |
 | date_demande | Date/heure | - | Non nul | Date d'envoi de la demande |
@@ -60,6 +62,7 @@ Règles de gestion :
 - Statut « acceptée » ou « refusée » : id_traitant et date_traitement sont obligatoires.
 - Statut « refusée » : motif_refus est obligatoire. Statut « acceptée » : motif_refus doit être nul.
 - Une demande « acceptée » ne peut servir qu'une seule fois à créer un compte membre.
+- Le demandeur ne peut pas se connecter tant que sa demande n'est pas acceptée.
 
 ## ENTRAINEMENT
 

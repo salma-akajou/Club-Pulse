@@ -11,7 +11,7 @@ Convention : clé primaire en **gras**, clé étrangère précédée de `#`.
 - `#id_groupe` : nul ; renseigné uniquement si role = membre (référence facultative vers GROUPE)
 - `#id_demande` : nul, unique ; renseigné uniquement si role = membre, référence vers DEMANDE_ADHESION
 
-**DEMANDE_ADHESION** (**id_demande**, nom, prenom, email, telephone, statut, motif_refus, date_demande, date_traitement, #id_activite, #id_traitant)
+**DEMANDE_ADHESION** (**id_demande**, nom, prenom, email, telephone, mot_de_passe, statut, motif_refus, date_demande, date_traitement, #id_activite, #id_traitant)
 - `#id_activite` : non nul
 - `#id_traitant` : nul, référence vers UTILISATEUR (rôle administrateur)
 
@@ -32,11 +32,12 @@ Convention : clé primaire en **gras**, clé étrangère précédée de `#`.
 - L'association **APPARTIENT** est de type (0,1)–(0,n) : le côté UTILISATEUR a une cardinalité maximale de 1, c'est donc sa clé qui reçoit la clé étrangère : `id_groupe` migre dans `UTILISATEUR`, sous forme de clé étrangère **nullable** (seuls les membres ont un groupe).
 - L'association **DOIT** est de type (0,n)–(1,1) : `id_membre` (UTILISATEUR) migre en clé étrangère non nulle dans `COTISATION`.
 - L'association **TRAITE** est de type (0,n)–(0,1) : `id_traitant` (UTILISATEUR) migre dans `DEMANDE_ADHESION`, sous forme de clé étrangère nullable.
-- L'association **CREE** est de type (0,1)–(0,1) : les deux côtés ont une cardinalité maximale de 1. Le compte utilisateur dépendant de la demande pour exister (et non l'inverse), c'est `UTILISATEUR` qui reçoit la clé étrangère : `id_demande` migre dans `UTILISATEUR`, nullable et **unique** (une demande ne peut créer qu'un seul compte).
+- L'association **CREE** est de type (0,1)–(0,1) : les deux côtés ont une cardinalité maximale de 1. Le compte utilisateur dépendant de la demande pour exister (et non l'inverse), c'est `UTILISATEUR` qui reçoit la clé étrangère : `id_demande` migre dans `UTILISATEUR`, nullable et **unique** (une demande ne peut créer qu'un seul compte). `UTILISATEUR.mot_de_passe` reprend la valeur de `DEMANDE_ADHESION.mot_de_passe` au moment de la création du compte.
 
 Règles de gestion associées :
 - `UTILISATEUR.id_groupe` et `UTILISATEUR.id_demande` ne sont renseignés que si `role` = membre ; `DEMANDE_ADHESION.id_traitant` doit référencer un utilisateur de rôle administrateur. Ces contrôles de cohérence sur le rôle ne peuvent pas être exprimés par une simple clé étrangère : ils devront être vérifiés au niveau de l'application.
 - Lorsqu'une demande passe au statut « acceptée » ou « refusée », `id_traitant` et `date_traitement` deviennent obligatoires ; `motif_refus` est obligatoire uniquement en cas de refus et doit rester nul en cas d'acceptation.
+- Le demandeur choisit son mot de passe dès l'envoi de la demande, mais ne peut se connecter qu'une fois celle-ci acceptée et son compte créé.
 - Lorsqu'une cotisation passe au statut « payée », `date_paiement` devient obligatoire ; elle reste nulle tant que le statut est « non payée ».
 
 ## Correspondance avec les tables MySQL

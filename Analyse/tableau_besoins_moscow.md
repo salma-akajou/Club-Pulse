@@ -76,11 +76,12 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 | Espace de connexion dédié aux entraîneurs | Le nom de l'entraîneur est renseigné comme simple champ texte dans la séance |
 | Paiement partiel d'une cotisation | Une cotisation est réglée en une seule fois |
 | Affectation d'un membre à plusieurs groupes à la fois | Un membre appartient à un seul groupe pour cette version |
-| Création de compte automatique à l'envoi d'une demande d'adhésion | Le compte n'est créé par l'administrateur qu'après acceptation de la demande |
+| Création de compte automatique à l'envoi d'une demande d'adhésion | Le compte n'est créé qu'après acceptation de la demande par l'administrateur, pas à l'envoi |
 
 ## Règles de gestion associées
 
-- Une demande d'adhésion ne crée pas automatiquement un compte ; seul l'administrateur peut l'accepter ou la refuser.
+- Une demande d'adhésion ne crée pas automatiquement un compte à l'envoi ; seul l'administrateur peut l'accepter ou la refuser.
+- Le demandeur choisit son mot de passe dès l'envoi de la demande, mais ne peut se connecter qu'une fois celle-ci acceptée.
 - Un motif est obligatoire en cas de refus d'une demande.
 - Une demande acceptée ne peut être utilisée qu'une seule fois pour créer un compte.
 - Chaque compte possède une adresse e-mail unique.

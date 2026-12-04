@@ -63,7 +63,7 @@ L’administrateur peut :
 - Consulter les demandes d’adhésion.
 - Accepter ou refuser une demande.
 - Renseigner un motif en cas de refus.
-- Créer le compte du membre après acceptation de sa demande.
+- Accepter une demande, ce qui crée automatiquement le compte du membre et l’affecte à un groupe.
 - Consulter et modifier les informations des membres.
 - Activer ou désactiver les comptes.
 - Affecter les membres à un groupe.
@@ -100,18 +100,19 @@ Le visiteur remplit un formulaire contenant :
 - Son adresse e-mail.
 - Son numéro de téléphone.
 - L’activité souhaitée.
+- Un mot de passe (au moins 8 caractères) et sa confirmation.
 
 La demande est ensuite examinée par l’administrateur.
 
 | Statut | Signification |
 |---|---|
 | En attente | La demande attend la vérification de l’administrateur. |
-| Acceptée | La demande est acceptée ; l’administrateur peut créer le compte du membre. |
+| Acceptée | La demande est acceptée ; le compte du membre est créé automatiquement et affecté à un groupe. |
 | Refusée | La demande n’est pas acceptée ; un motif de refus est enregistré. |
 
-L’envoi d’une demande ne crée pas automatiquement un compte.
+L’envoi d’une demande ne crée pas automatiquement un compte. Le demandeur ne peut pas se connecter tant que sa demande n’a pas été acceptée.
 
-Après acceptation, l’administrateur crée le compte du membre et l’affecte à un groupe de l’activité retenue. Les identifiants sont communiqués au membre en dehors de l’application.
+Après acceptation, le compte du membre est créé automatiquement avec l’e-mail et le mot de passe renseignés dans la demande, et affecté à un groupe de l’activité retenue. Le membre se connecte ensuite avec ces identifiants.
 
 ### Membres et groupes
 
@@ -238,7 +239,7 @@ L’administrateur dispose de pages dédiées à la gestion des demandes d’adh
 |---|---|
 | Tableau de bord | Indicateurs et dernières demandes d’adhésion en attente |
 | Demandes d’adhésion | Liste des demandes et filtres par statut |
-| Détail d’une demande | Consultation, acceptation ou refus avec motif |
+| Détail d’une demande | Consultation, acceptation avec attribution d’un groupe, ou refus avec motif |
 | Gestion des membres | Consultation, modification, activation et désactivation des comptes |
 | Création / modification d’un membre | Informations personnelles, compte et affectation à un groupe |
 | Gestion des activités | Ajout, modification et suppression des activités inutilisées |
@@ -257,6 +258,7 @@ Les formulaires de modification reprennent les formulaires d’ajout avec les in
 ## Règles de fonctionnement
 
 - Une demande d’adhésion ne crée pas automatiquement un compte.
+- Le demandeur choisit son mot de passe dès l’envoi de la demande, mais ne peut se connecter qu’une fois celle-ci acceptée.
 - Seul l’administrateur peut accepter ou refuser une demande.
 - Un motif est obligatoire en cas de refus.
 - Une demande acceptée ne peut être utilisée qu’une seule fois pour créer un compte.
@@ -299,10 +301,10 @@ Les formulaires de modification reprennent les formulaires d’ajout avec les in
 ## Exemple de parcours utilisateur
 
 1. Lina découvre le club et consulte l’activité Fitness.
-2. Elle remplit une demande d’adhésion.
+2. Elle remplit une demande d’adhésion avec un mot de passe de son choix.
 3. L’administrateur examine et accepte sa demande.
-4. Il crée son compte et l’affecte au groupe Fitness débutants.
-5. Lina se connecte et consulte les entraînements de son groupe.
+4. Son compte est créé automatiquement et affecté au groupe Fitness débutants.
+5. Lina se connecte avec son e-mail et son mot de passe, puis consulte les entraînements de son groupe.
 6. L’administrateur enregistre une cotisation avec son montant et son échéance.
 7. Lina règle sa cotisation au club.
 8. L’administrateur enregistre le paiement.

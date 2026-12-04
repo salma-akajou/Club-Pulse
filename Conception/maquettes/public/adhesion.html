@@ -335,6 +335,44 @@
                     </select>
                   </div>
 
+                  <!-- MOT DE PASSE -->
+                  <div class="col-sm-6">
+                    <label class="form-label" for="mot_de_passe">
+                      Mot de passe
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="password"
+                      class="form-control"
+                      id="mot_de_passe"
+                      name="mot_de_passe"
+                      placeholder="8 caractères minimum"
+                      autocomplete="new-password"
+                      minlength="8"
+                      required
+                    >
+                  </div>
+
+                  <!-- CONFIRMATION DU MOT DE PASSE -->
+                  <div class="col-sm-6">
+                    <label class="form-label" for="confirmation_mot_de_passe">
+                      Confirmer le mot de passe
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="password"
+                      class="form-control"
+                      id="confirmation_mot_de_passe"
+                      name="confirmation_mot_de_passe"
+                      placeholder="Ressaisissez le mot de passe"
+                      autocomplete="new-password"
+                      minlength="8"
+                      required
+                    >
+                  </div>
+
                 </div>
 
                 <button
@@ -452,6 +490,23 @@
     if (["1", "2", "3"].includes(activiteChoisie)) {
       listeActivites.value = activiteChoisie;
     }
+
+    // Vérifie que les deux mots de passe saisis sont identiques.
+    const motDePasse = document.getElementById("mot_de_passe");
+    const confirmationMotDePasse = document.getElementById("confirmation_mot_de_passe");
+
+    function verifierConfirmation() {
+      if (confirmationMotDePasse.value !== motDePasse.value) {
+        confirmationMotDePasse.setCustomValidity(
+          "Les deux mots de passe doivent être identiques."
+        );
+      } else {
+        confirmationMotDePasse.setCustomValidity("");
+      }
+    }
+
+    motDePasse.addEventListener("input", verifierConfirmation);
+    confirmationMotDePasse.addEventListener("input", verifierConfirmation);
 
     // Maquette uniquement : empêche un véritable envoi du formulaire.
     document.getElementById("formAdhesion").addEventListener("submit", function (event) {
