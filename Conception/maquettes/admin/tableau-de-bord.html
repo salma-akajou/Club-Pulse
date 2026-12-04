@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Administration — Club Pulse</title>
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap et icônes -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="cp-admin-page">
+
+  <!-- BARRE LATÉRALE -->
+  <aside class="cp-admin-sidebar">
+
+    <div class="cp-admin-brand-wrap">
+      <a
+        href="tableau-de-bord.html"
+        class="cp-admin-brand"
+        aria-label="Club Pulse — Tableau de bord administrateur"
+      >
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="30" cy="8" r="4" fill="currentColor"/>
+
+          <path
+            d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <span>CLUB PULSE</span>
+      </a>
+
+      <p>Espace administrateur</p>
+    </div>
+
+    <nav class="cp-admin-navigation" aria-label="Navigation administrateur">
+
+      <a
+        href="tableau-de-bord.html"
+        class="cp-admin-nav-link active"
+        aria-current="page"
+      >
+        <i class="bi bi-house-door" aria-hidden="true"></i>
+        <span>Tableau de bord</span>
+      </a>
+
+      <a href="activites.html" class="cp-admin-nav-link">
+        <i class="bi bi-grid" aria-hidden="true"></i>
+        <span>Activités</span>
+      </a>
+
+      <a href="groupes.html" class="cp-admin-nav-link">
+        <i class="bi bi-people" aria-hidden="true"></i>
+        <span>Groupes</span>
+      </a>
+
+      <a href="demandes-adhesion.html" class="cp-admin-nav-link">
+        <i class="bi bi-clipboard" aria-hidden="true"></i>
+        <span>Demandes d&rsquo;adhésion</span>
+      </a>
+
+      <a href="membres.html" class="cp-admin-nav-link">
+        <i class="bi bi-person" aria-hidden="true"></i>
+        <span>Membres</span>
+      </a>
+
+      <a href="entrainements.html" class="cp-admin-nav-link">
+        <i class="bi bi-calendar-event" aria-hidden="true"></i>
+        <span>Entraînements</span>
+      </a>
+
+      <a href="cotisations.html" class="cp-admin-nav-link">
+        <i class="bi bi-wallet2" aria-hidden="true"></i>
+        <span>Cotisations</span>
+      </a>
+
+      <a href="annonces.html" class="cp-admin-nav-link">
+        <i class="bi bi-megaphone" aria-hidden="true"></i>
+        <span>Annonces</span>
+      </a>
+
+    </nav>
+
+    <div class="cp-admin-sidebar-bottom">
+      <a href="../public/accueil.html" class="cp-admin-nav-link">
+        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+        <span>Retour au site</span>
+      </a>
+
+      <!-- Maquette : retour à la connexion -->
+      <a href="../public/connexion.html" class="cp-admin-nav-link">
+        <i class="bi bi-power" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </a>
+    </div>
+
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="cp-admin-main">
+
+    <!-- EN-TÊTE -->
+    <header class="cp-admin-header">
+
+      <div>
+        <h1>Tableau de bord</h1>
+
+        <p>
+          Bienvenue Nadia, voici un aperçu de la vie du club.
+        </p>
+      </div>
+
+      <div class="cp-admin-user">
+        <span class="cp-admin-avatar" aria-hidden="true">NB</span>
+
+        <div>
+          <strong>Nadia Benali</strong>
+          <span>Administratrice</span>
+        </div>
+      </div>
+
+    </header>
+
+    <main class="cp-admin-dashboard">
+
+      <!-- INDICATEURS -->
+      <section aria-label="Résumé de l&rsquo;activité du club">
+        <div class="row g-3 g-xl-4">
+
+          <div class="col-sm-6 col-xl-3">
+            <article class="cp-admin-stat">
+              <i class="bi bi-people" aria-hidden="true"></i>
+
+              <div>
+                <h2>Membres actifs</h2>
+                <p class="cp-admin-stat-value">48</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-xl-3">
+            <article class="cp-admin-stat">
+              <i class="bi bi-collection" aria-hidden="true"></i>
+
+              <div>
+                <h2>Groupes</h2>
+                <p class="cp-admin-stat-value">6</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-xl-3">
+            <article class="cp-admin-stat">
+              <i class="bi bi-clipboard-check" aria-hidden="true"></i>
+
+              <div>
+                <h2>Demandes en attente</h2>
+                <p class="cp-admin-stat-value">3</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-xl-3">
+            <article class="cp-admin-stat">
+              <i class="bi bi-wallet2" aria-hidden="true"></i>
+
+              <div>
+                <h2>Cotisations non payées</h2>
+                <p class="cp-admin-stat-value">8</p>
+                <p class="cp-admin-stat-detail">240 € à régler</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- DEMANDES D’ADHÉSION -->
+      <section
+        class="cp-admin-panel"
+        aria-labelledby="titre-demandes"
+      >
+
+        <div class="cp-admin-panel-header">
+          <h2 id="titre-demandes">
+            Demandes d&rsquo;adhésion en attente
+          </h2>
+
+          <a href="demandes-adhesion.html" class="cp-admin-text-link">
+            Voir les demandes
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table cp-admin-table">
+
+            <caption class="visually-hidden">
+              Les dernières demandes d&rsquo;adhésion en attente de traitement.
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Nom</th>
+                <th scope="col">Activité</th>
+                <th scope="col">Date de demande</th>
+                <th scope="col" class="text-center">Action</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Sarah Martin</td>
+                <td>Fitness</td>
+                <td>
+                  <time datetime="2026-12-03">03/12/2026</time>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=1"
+                    class="cp-admin-icon-link"
+                    aria-label="Consulter la demande de Sarah Martin"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>Yanis Bernard</td>
+                <td>Football</td>
+                <td>
+                  <time datetime="2026-12-02">02/12/2026</time>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=2"
+                    class="cp-admin-icon-link"
+                    aria-label="Consulter la demande de Yanis Bernard"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>Emma Dubois</td>
+                <td>Basketball</td>
+                <td>
+                  <time datetime="2026-12-01">01/12/2026</time>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=3"
+                    class="cp-admin-icon-link"
+                    aria-label="Consulter la demande de Emma Dubois"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+
+      </section>
+
+      <!-- PROCHAINS ENTRAÎNEMENTS -->
+      <section
+        class="cp-admin-panel"
+        aria-labelledby="titre-entrainements"
+      >
+
+        <div class="cp-admin-panel-header">
+          <h2 id="titre-entrainements">
+            Prochains entraînements
+          </h2>
+
+          <a href="entrainements.html" class="cp-admin-text-link">
+            Voir le planning
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table cp-admin-table">
+
+            <caption class="visually-hidden">
+              Les trois prochains entraînements prévus au club.
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Horaire</th>
+                <th scope="col">Groupe</th>
+                <th scope="col">Lieu</th>
+                <th scope="col">Entraîneur</th>
+                <th scope="col" class="text-center">Statut</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>
+                  <time datetime="2026-12-07">07/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Fitness — Groupe 1</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td class="text-center">
+                  <span class="cp-admin-badge cp-admin-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <time datetime="2026-12-08">08/12/2026</time>
+                </td>
+                <td>17:00 – 18:30</td>
+                <td>Football — Groupe 1</td>
+                <td>Terrain extérieur</td>
+                <td>Karim Diallo</td>
+                <td class="text-center">
+                  <span class="cp-admin-badge cp-admin-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <time datetime="2026-12-09">09/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Basketball — Groupe 2</td>
+                <td>Gymnase</td>
+                <td>Julie Laurent</td>
+                <td class="text-center">
+                  <span class="cp-admin-badge cp-admin-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer class="cp-admin-footer">
+      <p>Club Pulse · Espace administrateur</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

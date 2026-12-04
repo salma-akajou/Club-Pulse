@@ -5235,3 +5235,619 @@ button:focus-visible {
   .cp-member-page .cp-profile-card-title i { font-size: 28px; }
   .cp-member-page .cp-profile-button { font-size: 13px; }
 }
+
+/* ==================================================
+   CLUB PULSE — ESPACE ADMINISTRATEUR
+================================================== */
+
+.cp-admin-page {
+  --admin-navy: #142039;
+  --admin-orange: #f3652b;
+  --admin-orange-text: #c74716;
+  --admin-background: #f0f4f8;
+  --admin-muted: #626e81;
+  --admin-border: #d0d8e3;
+
+  margin: 0;
+  background: var(--admin-background);
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cp-admin-page *,
+.cp-admin-page *::before,
+.cp-admin-page *::after {
+  box-sizing: border-box;
+}
+
+.cp-admin-page a {
+  text-decoration: none;
+}
+
+.cp-admin-page a:focus-visible {
+  outline: 3px solid var(--admin-orange);
+  outline-offset: 4px;
+}
+
+/* Barre latérale */
+
+.cp-admin-page .cp-admin-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  padding: 24px 12px 18px;
+  overflow-y: auto;
+  border-right: 1px solid var(--admin-border);
+  background: #ffffff;
+}
+
+.cp-admin-page .cp-admin-brand-wrap {
+  padding: 0 6px;
+  margin-bottom: 30px;
+}
+
+.cp-admin-page .cp-admin-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--admin-navy);
+  white-space: nowrap;
+}
+
+.cp-admin-page .cp-admin-brand svg {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  color: var(--admin-orange);
+}
+
+.cp-admin-page .cp-admin-brand span {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 31px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.cp-admin-page .cp-admin-brand-wrap > p {
+  margin: 4px 0 0 47px;
+  color: var(--admin-muted);
+  font-size: 12px;
+}
+
+/* Navigation */
+
+.cp-admin-page .cp-admin-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 22px;
+}
+
+.cp-admin-page .cp-admin-nav-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  color: var(--admin-navy);
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.cp-admin-page .cp-admin-nav-link > i {
+  width: 24px;
+  flex-shrink: 0;
+  font-size: 23px;
+  line-height: 1;
+  text-align: center;
+}
+
+.cp-admin-page .cp-admin-nav-link:hover {
+  background: #f1f4f8;
+}
+
+.cp-admin-page .cp-admin-nav-link.active {
+  background: #fff0e6;
+  font-weight: 700;
+}
+
+.cp-admin-page .cp-admin-nav-link.active::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  border-radius: 8px 0 0 8px;
+  background: var(--admin-orange);
+}
+
+.cp-admin-page .cp-admin-nav-link.active > i {
+  color: var(--admin-orange);
+}
+
+.cp-admin-page .cp-admin-sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid var(--admin-border);
+}
+
+/* Contenu principal */
+
+.cp-admin-page .cp-admin-main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin-left: 250px;
+  padding: 27px;
+}
+
+.cp-admin-page .cp-admin-main > main {
+  flex-grow: 1;
+}
+
+/* En-tête */
+
+.cp-admin-page .cp-admin-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.cp-admin-page .cp-admin-header h1 {
+  margin: 0 0 6px;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(35px, 3.5vw, 49px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.cp-admin-page .cp-admin-header > div > p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 15px;
+}
+
+.cp-admin-page .cp-admin-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.cp-admin-page .cp-admin-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 51px;
+  height: 51px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #ffe4cf;
+  color: var(--admin-orange-text);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-user > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cp-admin-page .cp-admin-user strong {
+  font-size: 15px;
+}
+
+.cp-admin-page .cp-admin-user > div > span {
+  color: var(--admin-muted);
+  font-size: 13px;
+}
+
+/* Disposition du tableau de bord */
+
+.cp-admin-page .cp-admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* Indicateurs */
+
+.cp-admin-page .cp-admin-stat {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  height: 100%;
+  min-height: 130px;
+  padding: 22px 18px;
+  border: 1px solid var(--admin-orange);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.cp-admin-page .cp-admin-stat > i {
+  margin-top: 4px;
+  flex-shrink: 0;
+  color: var(--admin-orange);
+  font-size: 36px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-stat > div {
+  min-width: 0;
+}
+
+.cp-admin-page .cp-admin-stat h2 {
+  margin: 0 0 10px;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.cp-admin-page .cp-admin-stat-value {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 37px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cp-admin-page .cp-admin-stat-detail {
+  margin: 5px 0 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+}
+
+/* Panneaux */
+
+.cp-admin-page .cp-admin-panel {
+  padding: 21px;
+  border: 1px solid var(--admin-border);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.cp-admin-page .cp-admin-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.cp-admin-page .cp-admin-panel-header h2 {
+  margin: 0;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(27px, 2.6vw, 35px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+/* Liens */
+
+.cp-admin-page .cp-admin-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--admin-orange-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-text-link span {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-text-link:hover {
+  color: var(--admin-navy);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Tableaux */
+
+.cp-admin-page .cp-admin-table {
+  width: 100%;
+  margin: 0;
+  vertical-align: middle;
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--admin-navy);
+  --bs-table-border-color: #e0e5ed;
+}
+
+.cp-admin-page .cp-admin-table th,
+.cp-admin-page .cp-admin-table td {
+  padding: 12px 14px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.cp-admin-page .cp-admin-table thead th {
+  border-bottom: none;
+  background: #e5edf5;
+  font-weight: 700;
+}
+
+.cp-admin-page .cp-admin-table thead th:first-child {
+  border-radius: 7px 0 0 0;
+}
+
+.cp-admin-page .cp-admin-table thead th:last-child {
+  border-radius: 0 7px 0 0;
+}
+
+/* Icône consulter */
+
+.cp-admin-page .cp-admin-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 30px;
+  border-radius: 6px;
+  color: var(--admin-orange-text);
+  font-size: 23px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-icon-link:hover {
+  background: #fff0e6;
+  color: var(--admin-navy);
+}
+
+/* Badges */
+
+.cp-admin-page .cp-admin-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.cp-admin-page .cp-admin-badge-planned {
+  background: #dff3dc;
+  color: #23652b;
+}
+
+/* Pied de page */
+
+.cp-admin-page .cp-admin-footer {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--admin-border);
+}
+
+.cp-admin-page .cp-admin-footer p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+}
+
+/* Écrans intermédiaires */
+
+@media (max-width: 1399.98px) {
+  .cp-admin-page .cp-admin-sidebar {
+    width: 230px;
+  }
+
+  .cp-admin-page .cp-admin-main {
+    margin-left: 230px;
+    padding: 24px;
+  }
+
+  .cp-admin-page .cp-admin-brand span {
+    font-size: 28px;
+  }
+
+  .cp-admin-page .cp-admin-brand svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  .cp-admin-page .cp-admin-brand-wrap > p {
+    margin-left: 42px;
+    font-size: 11px;
+  }
+
+  .cp-admin-page .cp-admin-nav-link {
+    gap: 10px;
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  .cp-admin-page .cp-admin-stat {
+    gap: 12px;
+    padding: 19px 15px;
+  }
+
+  .cp-admin-page .cp-admin-stat > i {
+    font-size: 29px;
+  }
+
+  .cp-admin-page .cp-admin-stat h2 {
+    font-size: 12px;
+  }
+}
+
+/* Tablettes */
+
+@media (max-width: 991.98px) {
+  .cp-admin-page .cp-admin-sidebar {
+    width: 210px;
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .cp-admin-page .cp-admin-main {
+    margin-left: 210px;
+    padding: 21px;
+  }
+
+  .cp-admin-page .cp-admin-brand span {
+    font-size: 25px;
+  }
+
+  .cp-admin-page .cp-admin-brand svg {
+    width: 34px;
+    height: 34px;
+  }
+
+  .cp-admin-page .cp-admin-brand-wrap {
+    padding: 0 3px;
+  }
+
+  .cp-admin-page .cp-admin-brand-wrap > p {
+    margin-left: 38px;
+    font-size: 10px;
+  }
+
+  .cp-admin-page .cp-admin-nav-link {
+    gap: 8px;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .cp-admin-page .cp-admin-nav-link > i {
+    font-size: 21px;
+  }
+
+  .cp-admin-page .cp-admin-header {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .cp-admin-page .cp-admin-header > div > p {
+    font-size: 14px;
+  }
+
+  .cp-admin-page .cp-admin-stat {
+    min-height: 125px;
+  }
+}
+
+/* Téléphones : navigation au-dessus du contenu */
+
+@media (max-width: 767.98px) {
+  .cp-admin-page .cp-admin-sidebar {
+    position: static;
+    width: 100%;
+    padding: 17px 15px;
+    border-right: none;
+    border-bottom: 1px solid var(--admin-border);
+  }
+
+  .cp-admin-page .cp-admin-brand-wrap {
+    margin-bottom: 19px;
+    text-align: center;
+  }
+
+  .cp-admin-page .cp-admin-brand span {
+    font-size: 31px;
+  }
+
+  .cp-admin-page .cp-admin-brand svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cp-admin-page .cp-admin-brand-wrap > p {
+    margin: 4px 0 0;
+    font-size: 12px;
+  }
+
+  .cp-admin-page .cp-admin-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    padding-bottom: 0;
+  }
+
+  .cp-admin-page .cp-admin-nav-link {
+    min-height: 44px;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .cp-admin-page .cp-admin-sidebar-bottom {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 14px;
+    padding-top: 12px;
+  }
+
+  .cp-admin-page .cp-admin-main {
+    min-height: auto;
+    margin-left: 0;
+    padding: 23px 15px;
+  }
+
+  .cp-admin-page .cp-admin-header h1 {
+    font-size: 39px;
+  }
+
+  .cp-admin-page .cp-admin-avatar {
+    width: 43px;
+    height: 43px;
+    font-size: 16px;
+  }
+
+  .cp-admin-page .cp-admin-dashboard {
+    gap: 22px;
+  }
+
+  .cp-admin-page .cp-admin-stat {
+    min-height: 115px;
+    padding: 20px;
+  }
+
+  .cp-admin-page .cp-admin-stat > i {
+    font-size: 34px;
+  }
+
+  .cp-admin-page .cp-admin-stat h2 {
+    font-size: 13px;
+  }
+
+  .cp-admin-page .cp-admin-panel {
+    padding: 18px;
+  }
+
+  .cp-admin-page .cp-admin-panel-header h2 {
+    font-size: 29px;
+  }
+
+  .cp-admin-page .cp-admin-text-link {
+    font-size: 13px;
+  }
+}
