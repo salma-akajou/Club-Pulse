@@ -2658,3 +2658,224 @@ button:focus-visible {
     font-size: 12px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — TOUTES LES ANNONCES
+================================================== */
+
+/* Introduction */
+
+.announcements-page .cp-announcements-intro {
+  padding: 25px 0 35px;
+  background: #f0f3f8;
+}
+
+.announcements-page .cp-announcements-intro .cp-breadcrumb {
+  margin-bottom: 30px;
+}
+
+.announcements-page .cp-announcements-intro li[aria-current="page"] {
+  color: #c74716;
+}
+
+.announcements-page .cp-announcements-intro .cp-eyebrow {
+  margin-bottom: 7px;
+  letter-spacing: 0.5px;
+}
+
+.announcements-page .cp-announcements-intro .cp-page-title {
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.1;
+}
+
+.announcements-page .cp-announcements-intro .cp-intro-text {
+  max-width: 900px;
+  margin-bottom: 0;
+}
+
+/* Liste */
+
+.announcements-page .cp-announcements-list {
+  padding: 42px 0 48px;
+}
+
+/* Carte */
+
+.announcements-page .cp-news-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--cp-border);
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+/* Photo */
+
+.announcements-page .cp-news-photo {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1.95 / 1;
+  background: var(--cp-light);
+}
+
+.announcements-page .cp-news-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Contenu */
+
+.announcements-page .cp-news-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: flex-start;
+  padding: 19px 22px 22px;
+}
+
+/* Date */
+
+.announcements-page .cp-news-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  color: var(--cp-text);
+  font-size: 13px;
+}
+
+.announcements-page .cp-news-date svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--cp-orange);
+}
+
+/* Titre */
+
+.announcements-page .cp-news-content h2 {
+  margin: 0 0 10px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(27px, 2.7vw, 35px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.announcements-page .cp-news-content h2 a {
+  color: var(--cp-navy);
+}
+
+.announcements-page .cp-news-content h2 a:hover {
+  color: #c74716;
+}
+
+/* Extrait */
+
+.announcements-page .cp-news-content > p {
+  margin: 0 0 16px;
+  color: var(--cp-text);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Lien */
+
+.announcements-page .cp-news-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: auto;
+  color: #c74716;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.announcements-page .cp-news-link span {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.announcements-page .cp-news-link:hover {
+  color: var(--cp-navy);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Tablettes */
+
+@media (max-width: 991.98px) {
+  .announcements-page .cp-announcements-intro .cp-intro-text {
+    font-size: 16px;
+  }
+
+  .announcements-page .cp-news-content {
+    padding: 18px;
+  }
+
+  .announcements-page .cp-news-content h2 {
+    font-size: 29px;
+  }
+
+  .announcements-page .cp-news-content > p {
+    font-size: 14px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 767.98px) {
+  .announcements-page .cp-announcements-intro {
+    padding: 22px 0 28px;
+  }
+
+  .announcements-page .cp-announcements-intro .cp-breadcrumb {
+    margin-bottom: 25px;
+  }
+
+  .announcements-page .cp-announcements-intro .cp-page-title {
+    font-size: 44px;
+  }
+
+  .announcements-page .cp-announcements-list {
+    padding: 28px 0 34px;
+  }
+
+  .announcements-page .cp-news-photo {
+    aspect-ratio: 1.8 / 1;
+  }
+
+  .announcements-page .cp-news-content {
+    padding: 19px 20px 22px;
+  }
+
+  .announcements-page .cp-news-content h2 {
+    font-size: 31px;
+  }
+
+  .announcements-page .cp-news-content > p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .announcements-page .cp-announcements-intro .cp-page-title {
+    font-size: 38px;
+  }
+
+  .announcements-page .cp-news-content {
+    padding: 17px;
+  }
+
+  .announcements-page .cp-news-content h2 {
+    font-size: 28px;
+  }
+}
