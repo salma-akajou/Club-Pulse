@@ -6104,3 +6104,226 @@ button:focus-visible {
     font-size: 12px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — FORMULAIRE D'ACTIVITÉ
+================================================== */
+
+.cp-admin-page .cp-admin-activity-form-page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 23px;
+}
+
+/* Carte du formulaire */
+
+.cp-admin-page .cp-admin-form-panel {
+  width: 100%;
+  max-width: 1050px;
+  padding: 28px;
+}
+
+.cp-admin-page .cp-admin-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.cp-admin-page .cp-admin-form-heading > i {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-form-heading h2 {
+  margin: 0;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.cp-admin-page .cp-admin-form-intro {
+  margin: 0 0 26px;
+  color: var(--admin-muted);
+  font-size: 14px;
+}
+
+/* Champs */
+
+.cp-admin-page .cp-admin-form-field {
+  margin-bottom: 23px;
+}
+
+.cp-admin-page .cp-admin-form-field .form-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-form-field .form-label > span {
+  color: var(--admin-orange-text);
+}
+
+.cp-admin-page .cp-admin-form-field .form-control {
+  min-height: 45px;
+  padding: 10px 13px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cp-admin-page .cp-admin-form-field .form-control::placeholder {
+  color: #7b8492;
+  opacity: 1;
+}
+
+.cp-admin-page .cp-admin-form-field .form-control:focus {
+  border-color: var(--admin-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+.cp-admin-page .cp-admin-form-field textarea.form-control {
+  min-height: 155px;
+  resize: vertical;
+}
+
+/* Sélection de la photo */
+
+.cp-admin-page .cp-admin-form-field input[type="file"] {
+  padding: 0;
+  line-height: 43px;
+}
+
+.cp-admin-page .cp-admin-form-field input[type="file"]::file-selector-button {
+  margin: 0 13px 0 0;
+  padding: 0 15px;
+  border: none;
+  border-right: 1px solid #c5cfdd;
+  background: #edf1f6;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  line-height: 43px;
+  cursor: pointer;
+}
+
+.cp-admin-page .cp-admin-form-field input[type="file"]::file-selector-button:hover {
+  background: #e2e8f0;
+}
+
+.cp-admin-page .cp-admin-form-hint {
+  margin: 7px 0 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* Actions */
+
+.cp-admin-page .cp-admin-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 13px;
+  padding-top: 4px;
+}
+
+.cp-admin-page .cp-admin-form-cancel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: 11px 24px;
+  border: 1.5px solid var(--admin-navy);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.cp-admin-page .cp-admin-form-cancel:hover {
+  background: var(--admin-navy);
+  color: #ffffff;
+}
+
+.cp-admin-page .cp-admin-form-actions button:focus-visible {
+  outline: 3px solid var(--admin-orange);
+  outline-offset: 4px;
+}
+
+/* Message de la maquette */
+
+.cp-admin-page .cp-admin-form-message {
+  margin: 20px 0 0;
+  padding: 13px 16px;
+  border: 1px solid var(--admin-border);
+  border-radius: 8px;
+  background: #f0f4f8;
+  color: var(--admin-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tablettes */
+
+@media (max-width: 991.98px) {
+  .cp-admin-page .cp-admin-form-panel {
+    padding: 23px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-activity-form-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-admin-form-panel {
+    padding: 20px;
+  }
+
+  .cp-admin-page .cp-admin-form-heading {
+    gap: 11px;
+  }
+
+  .cp-admin-page .cp-admin-form-heading h2 {
+    font-size: 29px;
+  }
+
+  .cp-admin-page .cp-admin-form-heading > i {
+    font-size: 25px;
+  }
+
+  .cp-admin-page .cp-admin-form-intro {
+    font-size: 13px;
+  }
+
+  .cp-admin-page .cp-admin-form-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .cp-admin-page .cp-admin-form-actions > a,
+  .cp-admin-page .cp-admin-form-actions > button {
+    width: 100%;
+  }
+}
