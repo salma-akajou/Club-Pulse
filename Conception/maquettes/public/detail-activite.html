@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fitness — Club Pulse</title>
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="activities-page activity-detail-page">
+
+  <!-- NAVIGATION -->
+  <header class="cp-header">
+    <nav class="navbar navbar-expand-lg cp-navbar" aria-label="Navigation principale">
+      <div class="container">
+
+        <a class="cp-brand" href="accueil.html" aria-label="Club Pulse — Accueil">
+          <svg class="cp-brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="30" cy="8" r="4" fill="currentColor"/>
+            <path
+              d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+              stroke="currentColor"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>CLUB PULSE</span>
+        </a>
+
+        <button
+          class="navbar-toggler cp-menu-toggle"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navigationPublique"
+          aria-controls="navigationPublique"
+          aria-expanded="false"
+          aria-label="Afficher le menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navigationPublique">
+
+          <ul class="navbar-nav mx-auto cp-nav-links">
+            <li class="nav-item">
+              <a class="nav-link" href="accueil.html">Accueil</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="activites.html">
+                Activités
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="annonces.html">Annonces</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="a-propos.html">À propos</a>
+            </li>
+          </ul>
+
+          <div class="cp-nav-actions">
+            <a href="connexion.html" class="cp-button cp-button-outline">
+              Connexion
+            </a>
+
+            <a href="adhesion.html" class="cp-button cp-button-orange">
+              Rejoindre le club
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- FIL D’ARIANE -->
+    <div class="cp-detail-breadcrumb">
+      <div class="container">
+        <nav aria-label="Fil d’Ariane">
+          <ol class="cp-breadcrumb">
+            <li><a href="accueil.html">Accueil</a></li>
+            <li><a href="activites.html">Activités</a></li>
+            <li aria-current="page">Fitness</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- PRÉSENTATION DE L’ACTIVITÉ -->
+    <section class="cp-detail-hero" aria-labelledby="titre-activite">
+      <div class="container">
+        <div class="row align-items-center g-4 g-xl-5">
+
+          <div class="col-lg-6">
+            <div class="cp-detail-photo">
+              <img
+                src="../assets/images/fitness.png"
+                alt="Des participantes s’entraînent ensemble pendant une séance de fitness"
+                width="720"
+                height="480"
+              >
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="cp-detail-summary">
+
+              <p class="cp-eyebrow">Bougez à votre rythme</p>
+
+              <h1 id="titre-activite" class="cp-detail-title">
+                Fitness
+              </h1>
+
+              <span class="cp-orange-line" aria-hidden="true"></span>
+
+              <p>
+                Retrouvez votre énergie grâce à des entraînements variés,
+                dans une ambiance motivante et conviviale.
+              </p>
+
+              <p>
+                Renforcement musculaire, cardio et mobilité :
+                prenez plaisir à bouger et progressez avec le groupe.
+              </p>
+
+              <a
+                href="adhesion.html?activite=1"
+                class="cp-button cp-button-orange"
+              >
+                Demander une adhésion
+                <span aria-hidden="true">→</span>
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DESCRIPTION -->
+    <section class="cp-detail-description" aria-labelledby="titre-description">
+      <div class="container">
+
+        <p class="cp-eyebrow">L’esprit du fitness</p>
+
+        <h2 id="titre-description" class="cp-detail-section-title">
+          De l’énergie, ensemble.
+        </h2>
+
+        <span class="cp-orange-line" aria-hidden="true"></span>
+
+        <div class="cp-detail-description-text">
+          <p>
+            Le fitness est une activité complète qui vous aide à entretenir
+            votre forme, à gagner en tonus et à vous sentir mieux au quotidien.
+          </p>
+
+          <p>
+            Accessible à tous, il se pratique dans une ambiance dynamique
+            et bienveillante, où l’entraide et la motivation du groupe
+            font la différence.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GROUPES -->
+    <section class="cp-detail-groups" aria-labelledby="titre-groupes">
+      <div class="container">
+
+        <h2 id="titre-groupes" class="cp-detail-section-title">
+          Les groupes de fitness
+        </h2>
+
+        <span class="cp-orange-line" aria-hidden="true"></span>
+
+        <p class="cp-detail-section-intro">
+          Découvrez les groupes proposés pour cette activité.
+        </p>
+
+        <div class="row g-3 g-lg-4">
+
+          <!-- GROUPE 1 -->
+          <div class="col-md-6">
+            <article class="cp-group-card">
+
+              <div class="cp-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 48" fill="currentColor">
+                  <circle cx="32" cy="10" r="8"/>
+                  <circle cx="12" cy="16" r="6"/>
+                  <circle cx="52" cy="16" r="6"/>
+                  <path d="M18 44V33a14 14 0 0 1 28 0v11H18Z"/>
+                  <path d="M2 44V34a10 10 0 0 1 15-9 19 19 0 0 0-3 10v9H2Z"/>
+                  <path d="M50 44v-9a19 19 0 0 0-3-10 10 10 0 0 1 15 9v10H50Z"/>
+                </svg>
+              </div>
+
+              <div class="cp-group-content">
+                <h3>Fitness — Groupe 1</h3>
+                <p>Activité : Fitness</p>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- GROUPE 2 -->
+          <div class="col-md-6">
+            <article class="cp-group-card">
+
+              <div class="cp-group-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 48" fill="currentColor">
+                  <circle cx="32" cy="10" r="8"/>
+                  <circle cx="12" cy="16" r="6"/>
+                  <circle cx="52" cy="16" r="6"/>
+                  <path d="M18 44V33a14 14 0 0 1 28 0v11H18Z"/>
+                  <path d="M2 44V34a10 10 0 0 1 15-9 19 19 0 0 0-3 10v9H2Z"/>
+                  <path d="M50 44v-9a19 19 0 0 0-3-10 10 10 0 0 1 15 9v10H50Z"/>
+                </svg>
+              </div>
+
+              <div class="cp-group-content">
+                <h3>Fitness — Groupe 2</h3>
+                <p>Activité : Fitness</p>
+              </div>
+
+            </article>
+          </div>
+
+        </div>
+
+        <!-- INFORMATION -->
+        <div class="cp-group-notice">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 11v6"/>
+            <circle cx="12" cy="7.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+
+          <p>
+            L’affectation à un groupe est confirmée par l’administration
+            après acceptation de votre demande.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ADHÉSION -->
+    <section class="cp-detail-join">
+      <div class="container">
+
+        <div class="cp-join-banner">
+          <div>
+            <h2>Envie de nous rejoindre ?</h2>
+
+            <p>
+              Envoyez votre demande d’adhésion pour pratiquer
+              le fitness avec Club Pulse.
+            </p>
+          </div>
+
+          <a
+            href="adhesion.html?activite=1"
+            class="cp-button cp-button-orange"
+          >
+            Rejoindre le club
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="cp-footer">
+    <div class="container">
+
+      <div class="row gy-4 cp-footer-main">
+
+        <div class="col-lg-4 col-sm-6">
+          <a
+            class="cp-brand cp-footer-brand"
+            href="accueil.html"
+            aria-label="Club Pulse — Accueil"
+          >
+            <svg class="cp-brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="30" cy="8" r="4" fill="currentColor"/>
+              <path
+                d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+                stroke="currentColor"
+                stroke-width="5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+
+            <span>CLUB PULSE</span>
+          </a>
+
+          <p class="cp-footer-tagline">Le sport, ensemble.</p>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h2 class="cp-footer-title">Explorer</h2>
+
+          <ul class="cp-footer-links">
+            <li><a href="accueil.html">Accueil</a></li>
+            <li><a href="activites.html">Nos activités</a></li>
+            <li><a href="annonces.html">Annonces</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h2 class="cp-footer-title">Le club</h2>
+
+          <ul class="cp-footer-links">
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="adhesion.html">Demande d’adhésion</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-sm-6">
+          <h2 class="cp-footer-title">Mon espace</h2>
+
+          <ul class="cp-footer-links">
+            <li><a href="connexion.html">Connexion</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="cp-footer-bottom">
+        <p>© Club Pulse.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Menu mobile Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
