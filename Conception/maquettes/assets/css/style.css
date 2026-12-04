@@ -2083,14 +2083,6 @@ button:focus-visible {
   box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
 }
 
-.adhesion-page .cp-adhesion-hint {
-  margin: 9px 0 0;
-  color: var(--cp-muted);
-  font-size: 13px;
-  font-style: italic;
-  line-height: 1.6;
-}
-
 /* Envoi */
 
 .adhesion-page .cp-adhesion-submit {
@@ -2098,14 +2090,6 @@ button:focus-visible {
   min-height: 50px;
   margin-top: 28px;
   font-size: 16px;
-}
-
-.adhesion-page .cp-adhesion-note {
-  margin: 15px 0 0;
-  color: var(--cp-muted);
-  font-size: 13px;
-  line-height: 1.7;
-  text-align: center;
 }
 
 .adhesion-page .cp-adhesion-demo {
