@@ -6327,3 +6327,206 @@ button:focus-visible {
     width: 100%;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — GESTION DES GROUPES
+================================================== */
+
+.cp-admin-page .cp-admin-groups-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Filtre et bouton d'ajout */
+
+.cp-admin-page .cp-admin-groups-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 18px 22px;
+}
+
+.cp-admin-page .cp-admin-groups-filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cp-admin-page .cp-admin-groups-filter label {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-groups-filter .form-select {
+  width: 280px;
+  max-width: 100%;
+  min-height: 43px;
+  padding: 9px 38px 9px 13px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-admin-groups-filter .form-select:focus {
+  border-color: var(--admin-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* Tableau */
+
+.cp-admin-page .cp-admin-groups-table {
+  min-width: 650px;
+}
+
+.cp-admin-page .cp-admin-groups-table th,
+.cp-admin-page .cp-admin-groups-table td {
+  padding: 15px 16px;
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-admin-groups-table th:first-child {
+  width: 36%;
+}
+
+.cp-admin-page .cp-admin-groups-table th:nth-child(2) {
+  width: 23%;
+}
+
+.cp-admin-page .cp-admin-groups-table th:nth-child(3) {
+  width: 14%;
+}
+
+.cp-admin-page .cp-admin-groups-table th:last-child {
+  width: 27%;
+}
+
+.cp-admin-page .cp-admin-group-name {
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-group-activity {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 90px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #e8edf4;
+  color: var(--admin-navy);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.cp-admin-page .cp-admin-group-count {
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Icônes d'action */
+
+.cp-admin-page .cp-admin-group-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+
+/* Filtrage */
+
+.cp-admin-page .cp-admin-groups-table tr[hidden] {
+  display: none;
+}
+
+.cp-admin-page .cp-admin-groups-table .cp-admin-groups-empty {
+  padding: 28px 15px;
+  color: var(--admin-muted);
+  text-align: center;
+  white-space: normal;
+}
+
+/* Information */
+
+.cp-admin-page .cp-admin-groups-notice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  background: #edf1f6;
+}
+
+.cp-admin-page .cp-admin-groups-notice i {
+  flex-shrink: 0;
+  color: var(--admin-muted);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-groups-notice p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tablettes */
+
+@media (max-width: 991.98px) {
+  .cp-admin-page .cp-admin-groups-toolbar {
+    align-items: flex-start;
+    gap: 17px;
+    padding: 18px 20px;
+  }
+
+  .cp-admin-page .cp-admin-groups-filter .form-select {
+    width: 230px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-groups-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-admin-groups-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .cp-admin-page .cp-admin-groups-filter {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cp-admin-page .cp-admin-groups-filter .form-select {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-groups-toolbar .cp-admin-orange-button {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-groups-notice {
+    align-items: flex-start;
+    padding: 13px;
+  }
+
+  .cp-admin-page .cp-admin-groups-notice p {
+    font-size: 12px;
+  }
+}
