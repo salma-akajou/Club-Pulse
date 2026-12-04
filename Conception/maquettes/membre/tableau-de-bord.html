@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tableau de bord — Club Pulse</title>
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap et icônes -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="cp-member-page">
+
+  <!-- BARRE LATÉRALE -->
+  <aside class="cp-member-sidebar">
+
+    <div class="cp-member-brand-wrap">
+      <a
+        href="tableau-de-bord.html"
+        class="cp-member-brand"
+        aria-label="Club Pulse — Tableau de bord"
+      >
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="30" cy="8" r="4" fill="currentColor"/>
+
+          <path
+            d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <span>CLUB PULSE</span>
+      </a>
+
+      <p>Espace membre</p>
+    </div>
+
+    <nav class="cp-member-navigation" aria-label="Navigation membre">
+
+      <a
+        href="tableau-de-bord.html"
+        class="cp-member-nav-link active"
+        aria-current="page"
+      >
+        <i class="bi bi-house-door" aria-hidden="true"></i>
+        <span>Tableau de bord</span>
+      </a>
+
+      <a href="mon-groupe.html" class="cp-member-nav-link">
+        <i class="bi bi-people" aria-hidden="true"></i>
+        <span>Mon groupe</span>
+      </a>
+
+      <a href="mes-entrainements.html" class="cp-member-nav-link">
+        <i class="bi bi-calendar-event" aria-hidden="true"></i>
+        <span>Mes entraînements</span>
+      </a>
+
+      <a href="mes-cotisations.html" class="cp-member-nav-link">
+        <i class="bi bi-wallet2" aria-hidden="true"></i>
+        <span>Mes cotisations</span>
+      </a>
+
+      <a href="annonces.html" class="cp-member-nav-link">
+        <i class="bi bi-megaphone" aria-hidden="true"></i>
+        <span>Annonces</span>
+      </a>
+
+      <a href="mon-profil.html" class="cp-member-nav-link">
+        <i class="bi bi-person" aria-hidden="true"></i>
+        <span>Mon profil</span>
+      </a>
+
+    </nav>
+
+    <div class="cp-member-sidebar-bottom">
+
+      <a href="../public/accueil.html" class="cp-member-nav-link">
+        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+        <span>Retour au site</span>
+      </a>
+
+      <!-- Maquette : retour à la connexion -->
+      <a href="../public/connexion.html" class="cp-member-nav-link">
+        <i class="bi bi-power" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </a>
+
+    </div>
+
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="cp-member-main">
+
+    <!-- EN-TÊTE -->
+    <header class="cp-member-header">
+
+      <div>
+        <h1>Tableau de bord</h1>
+        <p>Bonjour Lina, voici les nouvelles de votre club.</p>
+      </div>
+
+      <a href="mon-profil.html" class="cp-member-user">
+        <span class="cp-member-avatar" aria-hidden="true">LM</span>
+
+        <span class="cp-member-user-info">
+          <strong>Lina Morel</strong>
+          <span>Membre</span>
+        </span>
+      </a>
+
+    </header>
+
+    <main>
+
+      <!-- RÉSUMÉ -->
+      <section class="cp-member-summary" aria-label="Résumé de votre espace">
+        <div class="row g-3 g-xl-4">
+
+          <div class="col-md-4">
+            <article class="cp-member-stat">
+
+              <div class="cp-member-stat-label">
+                <i class="bi bi-people-fill" aria-hidden="true"></i>
+                <h2>Mon groupe</h2>
+              </div>
+
+              <p class="cp-member-stat-value">Fitness — Groupe 1</p>
+              <p class="cp-member-stat-detail">Activité : Fitness</p>
+
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="cp-member-stat">
+
+              <div class="cp-member-stat-label">
+                <i class="bi bi-calendar-event" aria-hidden="true"></i>
+                <h2>Prochain entraînement</h2>
+              </div>
+
+              <p class="cp-member-stat-value">7 décembre</p>
+              <p class="cp-member-stat-detail">18:00 – 19:00</p>
+
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="cp-member-stat">
+
+              <div class="cp-member-stat-label">
+                <i class="bi bi-wallet2" aria-hidden="true"></i>
+                <h2>Cotisations non payées</h2>
+              </div>
+
+              <p class="cp-member-stat-value">1 cotisation</p>
+              <p class="cp-member-stat-detail">30 € à régler au club</p>
+
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ENTRAÎNEMENTS ET COTISATION -->
+      <div class="row g-4 cp-member-middle">
+
+        <div class="col-xl-7">
+          <section
+            class="cp-member-panel cp-member-training-panel"
+            aria-labelledby="titre-entrainements"
+          >
+
+            <div class="cp-member-panel-header">
+              <h2 id="titre-entrainements">
+                Prochains entraînements
+              </h2>
+
+              <a href="mes-entrainements.html" class="cp-member-text-link">
+                Voir le planning
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table cp-member-table">
+                <caption class="visually-hidden">
+                  Les prochaines séances du groupe Fitness — Groupe 1.
+                </caption>
+
+                <thead>
+                  <tr>
+                    <th scope="col">Date</th>
+                    <th scope="col">Horaire</th>
+                    <th scope="col">Lieu</th>
+                    <th scope="col">Statut</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>
+                      <time datetime="2026-12-07">07/12/2026</time>
+                    </td>
+                    <td>18:00 – 19:00</td>
+                    <td>Salle 1</td>
+                    <td>
+                      <span class="cp-member-badge cp-badge-planned">
+                        Prévu
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <time datetime="2026-12-09">09/12/2026</time>
+                    </td>
+                    <td>18:00 – 19:00</td>
+                    <td>Salle 1</td>
+                    <td>
+                      <span class="cp-member-badge cp-badge-planned">
+                        Prévu
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <time datetime="2026-12-11">11/12/2026</time>
+                    </td>
+                    <td>18:00 – 19:00</td>
+                    <td>Salle 1</td>
+                    <td>
+                      <span class="cp-member-badge cp-badge-cancelled">
+                        Annulé
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+
+              </table>
+            </div>
+
+          </section>
+        </div>
+
+        <div class="col-xl-5">
+          <section
+            class="cp-member-panel cp-member-payment-panel"
+            aria-labelledby="titre-cotisation"
+          >
+
+            <h2 id="titre-cotisation" class="cp-member-payment-title">
+              <i class="bi bi-wallet2" aria-hidden="true"></i>
+              À régler
+            </h2>
+
+            <h3>Cotisation de décembre</h3>
+
+            <div class="cp-member-payment-amount">
+              <p>30 €</p>
+
+              <span class="cp-member-badge cp-badge-unpaid">
+                Non payée
+              </span>
+            </div>
+
+            <p class="cp-member-payment-due">
+              Échéance :
+              <time datetime="2026-12-10">10/12/2026</time>
+            </p>
+
+            <a href="mes-cotisations.html" class="cp-member-outline-button">
+              Voir mes cotisations
+              <span aria-hidden="true">→</span>
+            </a>
+
+          </section>
+        </div>
+
+      </div>
+
+      <!-- ANNONCES -->
+      <section
+        class="cp-member-panel cp-member-news-panel"
+        aria-labelledby="titre-annonces"
+      >
+
+        <div class="cp-member-panel-header">
+          <h2 id="titre-annonces">Dernières annonces</h2>
+
+          <a href="annonces.html" class="cp-member-text-link">
+            Toutes les annonces
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- ANNONCE PUBLIQUE -->
+          <div class="col-lg-6">
+            <article class="cp-member-news-item">
+
+              <a
+                href="detail-annonce.html?id=1"
+                class="cp-member-news-photo"
+                aria-label="Lire : Une nouvelle saison commence"
+              >
+                <img
+                  src="../assets/images/annonce-rentree.png"
+                  alt="Des membres de Club Pulse réunis sur un terrain de sport"
+                  width="480"
+                  height="320"
+                  loading="lazy"
+                >
+              </a>
+
+              <div class="cp-member-news-content">
+                <time datetime="2026-12-04">04/12/2026</time>
+
+                <h3>
+                  <a href="detail-annonce.html?id=1">
+                    Une nouvelle saison commence
+                  </a>
+                </h3>
+
+                <span class="cp-member-badge cp-badge-public">
+                  Publique
+                </span>
+
+                <a
+                  href="detail-annonce.html?id=1"
+                  class="cp-member-text-link"
+                  aria-label="Lire la suite : Une nouvelle saison commence"
+                >
+                  Lire la suite
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- ANNONCE RÉSERVÉE AUX MEMBRES -->
+          <div class="col-lg-6">
+            <article class="cp-member-news-item">
+
+              <a
+                href="detail-annonce.html?id=5"
+                class="cp-member-news-photo"
+                aria-label="Lire : Informations pour les membres"
+              >
+                <img
+                  src="../assets/images/annonce-entrainement.png"
+                  alt="Des sportifs s’encouragent pendant un entraînement"
+                  width="480"
+                  height="320"
+                  loading="lazy"
+                >
+              </a>
+
+              <div class="cp-member-news-content">
+                <time datetime="2026-12-03">03/12/2026</time>
+
+                <h3>
+                  <a href="detail-annonce.html?id=5">
+                    Informations pour les membres
+                  </a>
+                </h3>
+
+                <span class="cp-member-badge cp-badge-members">
+                  Membres
+                </span>
+
+                <a
+                  href="detail-annonce.html?id=5"
+                  class="cp-member-text-link"
+                  aria-label="Lire la suite : Informations pour les membres"
+                >
+                  Lire la suite
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer class="cp-member-footer">
+      <p>Club Pulse · Espace membre</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
