@@ -2219,3 +2219,442 @@ button:focus-visible {
     padding-bottom: 32px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — CONNEXION
+================================================== */
+
+.cp-login-page {
+  --login-navy: #142039;
+  --login-orange: #f3652b;
+  --login-orange-hover: #db4f18;
+  --login-muted: #697386;
+  --login-border: #cbd2de;
+
+  margin: 0;
+  background: #f0f3f7;
+  color: var(--login-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.cp-login-page *,
+.cp-login-page *::before,
+.cp-login-page *::after {
+  box-sizing: border-box;
+}
+
+.cp-login-page a {
+  text-decoration: none;
+}
+
+.cp-login-page button,
+.cp-login-page input {
+  font: inherit;
+}
+
+.cp-login-page a:focus-visible,
+.cp-login-page button:focus-visible {
+  outline: 3px solid var(--login-orange);
+  outline-offset: 4px;
+}
+
+/* Centrage de la page */
+
+.cp-login-page .cp-login-layout {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 25px 0;
+}
+
+.cp-login-page .cp-login-layout > .container {
+  max-width: 1040px;
+}
+
+/* Logo */
+
+.cp-login-page .cp-login-brand-wrap {
+  margin-bottom: 26px;
+  text-align: center;
+}
+
+.cp-login-page .cp-login-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--login-navy);
+}
+
+.cp-login-page .cp-login-brand svg {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  color: var(--login-orange);
+}
+
+.cp-login-page .cp-login-brand span {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 45px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+/* Carte */
+
+.cp-login-page .cp-login-card {
+  display: grid;
+  grid-template-columns: 43% 57%;
+  overflow: hidden;
+  border: 1px solid #d9dfe8;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgb(20 32 57 / 8%);
+}
+
+/* Photo */
+
+.cp-login-page .cp-login-visual {
+  position: relative;
+  min-height: 490px;
+  overflow: hidden;
+  background: var(--login-navy);
+}
+
+.cp-login-page .cp-login-visual > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cp-login-page .cp-login-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 35%,
+    rgb(20 32 57 / 20%) 60%,
+    rgb(20 32 57 / 95%) 100%
+  );
+}
+
+.cp-login-page .cp-login-caption {
+  position: absolute;
+  right: 27px;
+  bottom: 30px;
+  left: 27px;
+  z-index: 1;
+  color: #ffffff;
+}
+
+.cp-login-page .cp-login-caption h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 37px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.cp-login-page .cp-login-caption p {
+  margin: 0;
+  color: #f1f3f7;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Partie formulaire */
+
+.cp-login-page .cp-login-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 34px 40px;
+}
+
+.cp-login-page .cp-login-eyebrow {
+  margin: 0 0 8px;
+  color: var(--login-orange);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.cp-login-page .cp-login-content h1 {
+  margin: 0 0 8px;
+  color: var(--login-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(48px, 5vw, 65px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.cp-login-page .cp-login-intro {
+  margin: 0 0 25px;
+  color: var(--login-muted);
+  font-size: 15px;
+}
+
+/* Champs */
+
+.cp-login-page .cp-login-field {
+  margin-bottom: 19px;
+}
+
+.cp-login-page .cp-login-field .form-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--login-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-login-page .cp-login-field .form-control {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1px solid var(--login-border);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--login-navy);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cp-login-page .cp-login-field .form-control::placeholder {
+  color: #858c99;
+  opacity: 1;
+}
+
+.cp-login-page .cp-login-field .form-control:focus {
+  border-color: var(--login-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* Affichage du mot de passe */
+
+.cp-login-page .cp-login-password {
+  position: relative;
+}
+
+.cp-login-page .cp-login-password .form-control {
+  padding-right: 52px;
+}
+
+.cp-login-page .cp-login-eye {
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 38px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: #737b89;
+  cursor: pointer;
+}
+
+.cp-login-page .cp-login-eye:hover,
+.cp-login-page .cp-login-eye[aria-pressed="true"] {
+  background: #f0f3f7;
+  color: var(--login-navy);
+}
+
+.cp-login-page .cp-login-eye svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Bouton */
+
+.cp-login-page .cp-login-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 49px;
+  margin-top: 25px;
+  padding: 11px 18px;
+  border: 1px solid var(--login-orange);
+  border-radius: 7px;
+  background: var(--login-orange);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cp-login-page .cp-login-submit:hover {
+  border-color: var(--login-orange-hover);
+  background: var(--login-orange-hover);
+}
+
+.cp-login-page .cp-login-submit span {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* Liens et message */
+
+.cp-login-page .cp-login-membership {
+  margin: 20px 0 0;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.cp-login-page .cp-login-membership a {
+  color: #c74716;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cp-login-page .cp-login-membership a:hover {
+  color: var(--login-navy);
+}
+
+.cp-login-page .cp-login-back {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.cp-login-page .cp-login-back a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--login-navy);
+  font-size: 14px;
+}
+
+.cp-login-page .cp-login-back a:hover {
+  color: #c74716;
+}
+
+.cp-login-page .cp-login-back span {
+  font-size: 21px;
+  line-height: 1;
+}
+
+.cp-login-page .cp-login-message {
+  margin: 17px 0 0;
+  padding: 12px;
+  border: 1px solid #d9dfe8;
+  border-radius: 7px;
+  background: #f0f3f7;
+  color: var(--login-navy);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Petites tablettes */
+
+@media (max-width: 991.98px) {
+  .cp-login-page .cp-login-content {
+    padding: 30px;
+  }
+
+  .cp-login-page .cp-login-caption {
+    right: 21px;
+    left: 21px;
+  }
+
+  .cp-login-page .cp-login-caption h2 {
+    font-size: 32px;
+  }
+
+  .cp-login-page .cp-login-eyebrow {
+    font-size: 20px;
+  }
+}
+
+/* Téléphones : formulaire seul */
+
+@media (max-width: 767.98px) {
+  .cp-login-page .cp-login-layout {
+    padding: 28px 0;
+  }
+
+  .cp-login-page .cp-login-layout > .container {
+    max-width: 540px;
+  }
+
+  .cp-login-page .cp-login-brand-wrap {
+    margin-bottom: 23px;
+  }
+
+  .cp-login-page .cp-login-brand svg {
+    width: 45px;
+    height: 45px;
+  }
+
+  .cp-login-page .cp-login-brand span {
+    font-size: 37px;
+  }
+
+  .cp-login-page .cp-login-card {
+    grid-template-columns: 1fr;
+    border-radius: 16px;
+  }
+
+  .cp-login-page .cp-login-visual {
+    display: none;
+  }
+
+  .cp-login-page .cp-login-content {
+    padding: 32px 27px;
+  }
+
+  .cp-login-page .cp-login-content h1 {
+    font-size: 55px;
+  }
+
+  .cp-login-page .cp-login-back {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .cp-login-page .cp-login-content {
+    padding: 28px 20px;
+  }
+
+  .cp-login-page .cp-login-eyebrow {
+    font-size: 18px;
+  }
+
+  .cp-login-page .cp-login-content h1 {
+    font-size: 49px;
+  }
+
+  .cp-login-page .cp-login-membership {
+    font-size: 12px;
+  }
+}
