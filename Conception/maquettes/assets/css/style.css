@@ -5851,3 +5851,246 @@ button:focus-visible {
     font-size: 13px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — ADMINISTRATION DES ACTIVITÉS
+================================================== */
+
+.cp-admin-page .cp-admin-activities {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Bouton d’ajout */
+
+.cp-admin-page .cp-admin-activities-toolbar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cp-admin-page .cp-admin-orange-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 45px;
+  padding: 11px 19px;
+  border: 1px solid var(--admin-orange);
+  border-radius: 8px;
+  background: var(--admin-orange);
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.cp-admin-page .cp-admin-orange-button i {
+  font-size: 19px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-orange-button:hover {
+  border-color: #db4f18;
+  background: #db4f18;
+  color: #ffffff;
+}
+
+/* Tableau */
+
+.cp-admin-page .cp-admin-activities-panel {
+  padding: 22px;
+}
+
+.cp-admin-page .cp-admin-activities-table {
+  min-width: 780px;
+}
+
+.cp-admin-page .cp-admin-activities-table th,
+.cp-admin-page .cp-admin-activities-table td {
+  padding: 17px 15px;
+}
+
+.cp-admin-page .cp-admin-activities-table thead th {
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+
+.cp-admin-page .cp-admin-activities-table th:first-child {
+  width: 34%;
+}
+
+.cp-admin-page .cp-admin-activities-table th:nth-child(2) {
+  width: 40%;
+}
+
+.cp-admin-page .cp-admin-activities-table th:nth-child(3) {
+  width: 10%;
+}
+
+.cp-admin-page .cp-admin-activities-table th:last-child {
+  width: 16%;
+}
+
+/* Photo et nom */
+
+.cp-admin-page .cp-admin-activity-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cp-admin-page .cp-admin-activity-identity img {
+  display: block;
+  width: 130px;
+  height: 87px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.cp-admin-page .cp-admin-activity-identity h3 {
+  margin: 0;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+/* Description et nombre de groupes */
+
+.cp-admin-page .cp-admin-activities-table .cp-admin-activity-description {
+  min-width: 235px;
+  color: var(--admin-navy);
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: normal;
+}
+
+.cp-admin-page .cp-admin-activity-count {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Actions */
+
+.cp-admin-page .cp-admin-activity-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cp-admin-page .cp-admin-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  padding: 0;
+  border: 1px solid var(--admin-navy);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--admin-navy);
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cp-admin-page .cp-admin-action-button:hover {
+  background: #edf1f6;
+  color: var(--admin-navy);
+}
+
+.cp-admin-page .cp-admin-action-button:focus-visible {
+  outline: 3px solid var(--admin-orange);
+  outline-offset: 4px;
+}
+
+.cp-admin-page .cp-admin-action-button:disabled {
+  border-color: #c8cdd4;
+  background: #f1f2f4;
+  color: #9aA1ab;
+  cursor: not-allowed;
+}
+
+/* Information */
+
+.cp-admin-page .cp-admin-activities-notice {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 20px;
+  padding: 13px 17px;
+  border-radius: 9px;
+  background: #edf1f6;
+}
+
+.cp-admin-page .cp-admin-activities-notice i {
+  flex-shrink: 0;
+  color: var(--admin-muted);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-activities-notice p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tablettes */
+
+@media (max-width: 991.98px) {
+  .cp-admin-page .cp-admin-activities-panel {
+    padding: 20px;
+  }
+
+  .cp-admin-page .cp-admin-activity-identity img {
+    width: 110px;
+    height: 78px;
+  }
+
+  .cp-admin-page .cp-admin-activity-identity h3 {
+    font-size: 25px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-activities {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-admin-activities-toolbar {
+    justify-content: stretch;
+  }
+
+  .cp-admin-page .cp-admin-activities-toolbar .cp-admin-orange-button {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-activities-panel {
+    padding: 17px;
+  }
+
+  .cp-admin-page .cp-admin-activities-notice {
+    align-items: flex-start;
+    gap: 11px;
+    padding: 13px;
+  }
+
+  .cp-admin-page .cp-admin-activities-notice p {
+    font-size: 12px;
+  }
+}
