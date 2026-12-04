@@ -4892,42 +4892,6 @@ button:focus-visible {
   gap: 23px;
 }
 
-/* Filtre */
-
-.cp-member-page .cp-member-announcements-filter {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  height: auto;
-  padding: 17px 22px;
-}
-
-.cp-member-page .cp-member-announcements-filter label {
-  margin: 0;
-  color: var(--member-navy);
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.cp-member-page .cp-member-announcements-filter .form-select {
-  width: 285px;
-  max-width: 100%;
-  min-height: 42px;
-  padding: 9px 38px 9px 13px;
-  border: 1px solid #c5cfdd;
-  border-radius: 7px;
-  background-color: #ffffff;
-  color: var(--member-navy);
-  font-family: "Inter", sans-serif;
-  font-size: 14px;
-}
-
-.cp-member-page .cp-member-announcements-filter .form-select:focus {
-  border-color: var(--member-orange);
-  outline: none;
-  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
-}
-
 /* Cartes */
 
 .cp-member-page .cp-member-announcement-card {
@@ -5017,22 +4981,6 @@ button:focus-visible {
   margin-top: auto;
 }
 
-/* Filtrage */
-
-.cp-member-page #listeAnnonces > [hidden] {
-  display: none;
-}
-
-.cp-member-page .cp-member-announcements-empty {
-  margin: 0;
-  padding: 28px 20px;
-  border: 1px solid var(--member-border);
-  border-radius: 12px;
-  background: #ffffff;
-  color: var(--member-muted);
-  text-align: center;
-}
-
 /* Tablettes */
 
 @media (max-width: 991.98px) {
@@ -5054,17 +5002,6 @@ button:focus-visible {
 @media (max-width: 575.98px) {
   .cp-member-page .cp-member-announcements {
     gap: 20px;
-  }
-
-  .cp-member-page .cp-member-announcements-filter {
-    align-items: stretch;
-    flex-direction: column;
-    gap: 8px;
-    padding: 17px;
-  }
-
-  .cp-member-page .cp-member-announcements-filter .form-select {
-    width: 100%;
   }
 
   .cp-member-page .cp-member-announcement-photo {

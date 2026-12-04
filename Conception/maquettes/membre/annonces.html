@@ -137,26 +137,12 @@
 
     <main class="cp-member-announcements">
 
-      <!-- FILTRE -->
-      <section
-        class="cp-member-panel cp-member-announcements-filter"
-        aria-label="Filtrer les annonces"
-      >
-        <label for="visibilite">Visibilité</label>
-
-        <select id="visibilite" class="form-select">
-          <option value="toutes">Toutes les annonces</option>
-          <option value="publique">Publiques</option>
-          <option value="membres">Réservées aux membres</option>
-        </select>
-      </section>
-
       <!-- LISTE DES ANNONCES -->
       <section aria-label="Liste des annonces">
         <div class="row g-4" id="listeAnnonces">
 
           <!-- ANNONCE 1 -->
-          <div class="col-lg-6" data-visibilite="publique">
+          <div class="col-lg-6">
             <article class="cp-member-announcement-card">
 
               <a
@@ -210,7 +196,7 @@
           </div>
 
           <!-- ANNONCE 2 -->
-          <div class="col-lg-6" data-visibilite="membres">
+          <div class="col-lg-6">
             <article class="cp-member-announcement-card">
 
               <a
@@ -264,7 +250,7 @@
           </div>
 
           <!-- ANNONCE 3 -->
-          <div class="col-lg-6" data-visibilite="publique">
+          <div class="col-lg-6">
             <article class="cp-member-announcement-card">
 
               <a
@@ -318,7 +304,7 @@
           </div>
 
           <!-- ANNONCE 4 -->
-          <div class="col-lg-6" data-visibilite="membres">
+          <div class="col-lg-6">
             <article class="cp-member-announcement-card">
 
               <a
@@ -374,20 +360,6 @@
 
         </div>
 
-        <p
-          id="aucuneAnnonce"
-          class="cp-member-announcements-empty"
-          hidden
-        >
-          Aucune annonce pour la visibilité sélectionnée.
-        </p>
-
-        <p
-          id="resultatAnnonces"
-          class="visually-hidden"
-          role="status"
-        ></p>
-
       </section>
 
     </main>
@@ -397,42 +369,6 @@
     </footer>
 
   </div>
-
-  <script>
-    const filtreVisibilite = document.getElementById("visibilite");
-
-    const cartesAnnonces = document.querySelectorAll(
-      "#listeAnnonces [data-visibilite]"
-    );
-
-    const messageVide = document.getElementById("aucuneAnnonce");
-    const resultat = document.getElementById("resultatAnnonces");
-
-    function filtrerAnnonces() {
-      let nombreVisible = 0;
-
-      cartesAnnonces.forEach(function (carte) {
-        const afficher =
-          filtreVisibilite.value === "toutes" ||
-          carte.dataset.visibilite === filtreVisibilite.value;
-
-        carte.hidden = !afficher;
-
-        if (afficher) {
-          nombreVisible++;
-        }
-      });
-
-      messageVide.hidden = nombreVisible > 0;
-
-      resultat.textContent =
-        nombreVisible + " annonce(s) affichée(s).";
-    }
-
-    filtreVisibilite.addEventListener("change", filtrerAnnonces);
-
-    filtrerAnnonces();
-  </script>
 
 </body>
 </html>
