@@ -4293,3 +4293,249 @@ button:focus-visible {
     height: 225px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — MES ENTRAÎNEMENTS
+   Complète les styles de l’espace membre
+================================================== */
+
+.cp-member-page .cp-training-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.cp-member-page .cp-training-page > .cp-member-panel {
+  height: auto;
+}
+
+/* Groupe */
+
+.cp-member-page .cp-training-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+}
+
+.cp-member-page .cp-training-group-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-right: 20px;
+  border-right: 1px solid var(--member-border);
+  color: var(--member-orange);
+}
+
+.cp-member-page .cp-training-group-icon i {
+  font-size: 37px;
+  line-height: 1;
+}
+
+.cp-member-page .cp-training-group h2 {
+  margin: 0 0 3px;
+  color: var(--member-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cp-member-page .cp-training-group p {
+  margin: 0;
+  color: var(--member-muted);
+  font-size: 14px;
+}
+
+/* Filtres */
+
+.cp-member-page .cp-training-filters {
+  padding: 18px 22px;
+}
+
+.cp-member-page .cp-training-filters .form-label {
+  margin-bottom: 7px;
+  color: var(--member-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-member-page .cp-training-filters .form-select {
+  min-height: 43px;
+  padding: 9px 38px 9px 13px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--member-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.cp-member-page .cp-training-filters .form-select:focus {
+  border-color: var(--member-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* En-tête du planning */
+
+.cp-member-page .cp-training-schedule {
+  padding: 23px;
+}
+
+.cp-member-page .cp-training-schedule-header {
+  margin-bottom: 23px;
+}
+
+.cp-member-page .cp-training-schedule-header h2 {
+  margin: 0 0 6px;
+  color: var(--member-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(30px, 3vw, 40px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.cp-member-page .cp-training-schedule-header p {
+  margin: 0;
+  color: var(--member-muted);
+  font-size: 14px;
+}
+
+/* Tableau */
+
+.cp-member-page .cp-training-table th,
+.cp-member-page .cp-training-table td {
+  padding: 13px 14px;
+  font-size: 14px;
+}
+
+.cp-member-page .cp-training-table thead th {
+  background: #e6edf5;
+}
+
+.cp-member-page .cp-training-table tbody tr:last-child td {
+  border-bottom-color: var(--member-border);
+}
+
+.cp-member-page .cp-training-table .cp-member-badge {
+  min-width: 70px;
+}
+
+.cp-member-page .cp-training-table .cp-training-empty {
+  padding: 30px 15px;
+  color: var(--member-muted);
+  text-align: center;
+  white-space: normal;
+}
+
+/* Respect des lignes masquées par le filtre */
+
+.cp-member-page .cp-training-table tr[hidden] {
+  display: none;
+}
+
+/* Information */
+
+.cp-member-page .cp-training-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 21px;
+}
+
+.cp-member-page .cp-training-notice i {
+  flex-shrink: 0;
+  color: var(--member-orange);
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.cp-member-page .cp-training-notice p {
+  margin: 0;
+  color: var(--member-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Tablettes */
+
+@media (max-width: 991.98px) {
+  .cp-member-page .cp-training-group {
+    padding: 19px 20px;
+  }
+
+  .cp-member-page .cp-training-group h2 {
+    font-size: 19px;
+  }
+
+  .cp-member-page .cp-training-schedule {
+    padding: 20px;
+  }
+
+  .cp-member-page .cp-training-table th,
+  .cp-member-page .cp-training-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 767.98px) {
+  .cp-member-page .cp-training-page {
+    gap: 19px;
+  }
+
+  .cp-member-page .cp-training-group {
+    gap: 15px;
+    padding: 18px;
+  }
+
+  .cp-member-page .cp-training-group-icon {
+    padding-right: 15px;
+  }
+
+  .cp-member-page .cp-training-group-icon i {
+    font-size: 31px;
+  }
+
+  .cp-member-page .cp-training-group h2 {
+    font-size: 18px;
+  }
+
+  .cp-member-page .cp-training-group p {
+    font-size: 13px;
+  }
+
+  .cp-member-page .cp-training-filters {
+    padding: 18px;
+  }
+
+  .cp-member-page .cp-training-schedule {
+    padding: 18px;
+  }
+
+  .cp-member-page .cp-training-schedule-header {
+    margin-bottom: 19px;
+  }
+
+  .cp-member-page .cp-training-schedule-header h2 {
+    font-size: 31px;
+  }
+
+  .cp-member-page .cp-training-schedule-header p {
+    font-size: 13px;
+  }
+
+  .cp-member-page .cp-training-notice {
+    margin-top: 18px;
+  }
+
+  .cp-member-page .cp-training-notice p {
+    font-size: 12px;
+  }
+}

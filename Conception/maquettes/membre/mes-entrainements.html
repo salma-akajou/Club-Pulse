@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mes entraînements — Club Pulse</title>
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap et icônes -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="cp-member-page">
+
+  <!-- BARRE LATÉRALE -->
+  <aside class="cp-member-sidebar">
+
+    <div class="cp-member-brand-wrap">
+      <a
+        href="tableau-de-bord.html"
+        class="cp-member-brand"
+        aria-label="Club Pulse — Tableau de bord"
+      >
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="30" cy="8" r="4" fill="currentColor"/>
+
+          <path
+            d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <span>CLUB PULSE</span>
+      </a>
+
+      <p>Espace membre</p>
+    </div>
+
+    <nav class="cp-member-navigation" aria-label="Navigation membre">
+
+      <a href="tableau-de-bord.html" class="cp-member-nav-link">
+        <i class="bi bi-house-door" aria-hidden="true"></i>
+        <span>Tableau de bord</span>
+      </a>
+
+      <a href="mon-groupe.html" class="cp-member-nav-link">
+        <i class="bi bi-people" aria-hidden="true"></i>
+        <span>Mon groupe</span>
+      </a>
+
+      <a
+        href="mes-entrainements.html"
+        class="cp-member-nav-link active"
+        aria-current="page"
+      >
+        <i class="bi bi-calendar-event" aria-hidden="true"></i>
+        <span>Mes entraînements</span>
+      </a>
+
+      <a href="mes-cotisations.html" class="cp-member-nav-link">
+        <i class="bi bi-wallet2" aria-hidden="true"></i>
+        <span>Mes cotisations</span>
+      </a>
+
+      <a href="annonces.html" class="cp-member-nav-link">
+        <i class="bi bi-megaphone" aria-hidden="true"></i>
+        <span>Annonces</span>
+      </a>
+
+      <a href="mon-profil.html" class="cp-member-nav-link">
+        <i class="bi bi-person" aria-hidden="true"></i>
+        <span>Mon profil</span>
+      </a>
+
+    </nav>
+
+    <div class="cp-member-sidebar-bottom">
+
+      <a href="../public/accueil.html" class="cp-member-nav-link">
+        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+        <span>Retour au site</span>
+      </a>
+
+      <!-- Maquette : retour à la connexion -->
+      <a href="../public/connexion.html" class="cp-member-nav-link">
+        <i class="bi bi-power" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </a>
+
+    </div>
+
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="cp-member-main">
+
+    <!-- EN-TÊTE -->
+    <header class="cp-member-header">
+
+      <div>
+        <h1>Mes entraînements</h1>
+
+        <p>
+          Consultez le planning de votre groupe
+          et les informations de chaque séance.
+        </p>
+      </div>
+
+      <a href="mon-profil.html" class="cp-member-user">
+        <span class="cp-member-avatar" aria-hidden="true">LM</span>
+
+        <span class="cp-member-user-info">
+          <strong>Lina Morel</strong>
+          <span>Membre</span>
+        </span>
+      </a>
+
+    </header>
+
+    <main class="cp-training-page">
+
+      <!-- RAPPEL DU GROUPE -->
+      <section
+        class="cp-member-panel cp-training-group"
+        aria-labelledby="titre-groupe"
+      >
+
+        <div class="cp-training-group-icon" aria-hidden="true">
+          <i class="bi bi-people-fill"></i>
+        </div>
+
+        <div>
+          <h2 id="titre-groupe">Fitness — Groupe 1</h2>
+          <p>Activité : Fitness</p>
+        </div>
+
+      </section>
+
+      <!-- FILTRES -->
+      <section
+        class="cp-member-panel cp-training-filters"
+        aria-label="Filtrer les entraînements"
+      >
+        <div class="row g-3">
+
+          <div class="col-md-5">
+            <label for="periode" class="form-label">
+              Période
+            </label>
+
+            <select id="periode" class="form-select">
+              <option value="toutes">Toutes les périodes</option>
+              <option value="2026-12" selected>Décembre 2026</option>
+              <option value="2027-01">Janvier 2027</option>
+            </select>
+          </div>
+
+          <div class="col-md-5">
+            <label for="statut" class="form-label">
+              Statut
+            </label>
+
+            <select id="statut" class="form-select">
+              <option value="tous">Tous les statuts</option>
+              <option value="prevu">Prévu</option>
+              <option value="annule">Annulé</option>
+            </select>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PLANNING -->
+      <section
+        class="cp-member-panel cp-training-schedule"
+        aria-labelledby="titre-planning"
+      >
+
+        <div class="cp-training-schedule-header">
+          <h2 id="titre-planning">Le planning du groupe</h2>
+
+          <p>
+            Dates, horaires, lieux et entraîneurs de vos séances.
+          </p>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table cp-member-table cp-training-table">
+
+            <caption class="visually-hidden">
+              Planning des entraînements du groupe Fitness — Groupe 1.
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Horaire</th>
+                <th scope="col">Lieu</th>
+                <th scope="col">Entraîneur</th>
+                <th scope="col">Statut</th>
+              </tr>
+            </thead>
+
+            <tbody id="listeEntrainements">
+
+              <tr data-periode="2026-12" data-statut="prevu">
+                <td>
+                  <time datetime="2026-12-07">07/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td>
+                  <span class="cp-member-badge cp-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-periode="2026-12" data-statut="prevu">
+                <td>
+                  <time datetime="2026-12-09">09/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td>
+                  <span class="cp-member-badge cp-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-periode="2026-12" data-statut="annule">
+                <td>
+                  <time datetime="2026-12-11">11/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td>
+                  <span class="cp-member-badge cp-badge-cancelled">
+                    Annulé
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-periode="2026-12" data-statut="prevu">
+                <td>
+                  <time datetime="2026-12-14">14/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td>
+                  <span class="cp-member-badge cp-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-periode="2026-12" data-statut="prevu">
+                <td>
+                  <time datetime="2026-12-16">16/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td>
+                  <span class="cp-member-badge cp-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-periode="2026-12" data-statut="prevu">
+                <td>
+                  <time datetime="2026-12-18">18/12/2026</time>
+                </td>
+                <td>18:00 – 19:00</td>
+                <td>Salle 1</td>
+                <td>Nadia Benali</td>
+                <td>
+                  <span class="cp-member-badge cp-badge-planned">
+                    Prévu
+                  </span>
+                </td>
+              </tr>
+
+              <!-- Message si aucun résultat -->
+              <tr id="aucunEntrainement" hidden>
+                <td colspan="5" class="cp-training-empty">
+                  Aucun entraînement pour les filtres sélectionnés.
+                </td>
+              </tr>
+
+            </tbody>
+
+          </table>
+        </div>
+
+        <p
+          id="resultatFiltrage"
+          class="visually-hidden"
+          role="status"
+        ></p>
+
+        <!-- INFORMATION -->
+        <div class="cp-training-notice">
+          <i class="bi bi-info-circle" aria-hidden="true"></i>
+
+          <p>
+            Une séance annulée n’aura pas lieu.
+            Pensez à consulter régulièrement votre planning.
+          </p>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer class="cp-member-footer">
+      <p>Club Pulse · Espace membre</p>
+    </footer>
+
+  </div>
+
+  <!-- Filtrage simple de la maquette -->
+  <script>
+    const filtrePeriode = document.getElementById("periode");
+    const filtreStatut = document.getElementById("statut");
+
+    const lignes = document.querySelectorAll(
+      "#listeEntrainements tr[data-periode]"
+    );
+
+    const messageVide = document.getElementById("aucunEntrainement");
+    const resultat = document.getElementById("resultatFiltrage");
+
+    function filtrerEntrainements() {
+      let nombreVisible = 0;
+
+      lignes.forEach(function (ligne) {
+        const bonnePeriode =
+          filtrePeriode.value === "toutes" ||
+          ligne.dataset.periode === filtrePeriode.value;
+
+        const bonStatut =
+          filtreStatut.value === "tous" ||
+          ligne.dataset.statut === filtreStatut.value;
+
+        const afficher = bonnePeriode && bonStatut;
+
+        ligne.hidden = !afficher;
+
+        if (afficher) {
+          nombreVisible++;
+        }
+      });
+
+      messageVide.hidden = nombreVisible > 0;
+
+      resultat.textContent =
+        nombreVisible + " entraînement(s) affiché(s).";
+    }
+
+    filtrePeriode.addEventListener("change", filtrerEntrainements);
+    filtreStatut.addEventListener("change", filtrerEntrainements);
+
+    filtrerEntrainements();
+  </script>
+
+</body>
+</html>
