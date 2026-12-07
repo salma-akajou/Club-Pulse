@@ -163,19 +163,6 @@
           </div>
 
           <div class="cp-admin-payments-filter">
-            <label for="filtreMembre">Membre</label>
-
-            <select id="filtreMembre" class="form-select">
-              <option value="tous">Tous les membres</option>
-              <option value="1">Lina Morel</option>
-              <option value="2">Sarah Martin</option>
-              <option value="3">Yanis Bernard</option>
-              <option value="4">Emma Dubois</option>
-              <option value="5">Lucas Petit</option>
-            </select>
-          </div>
-
-          <div class="cp-admin-payments-filter">
             <label for="filtreStatut">Statut</label>
 
             <select id="filtreStatut" class="form-select">
@@ -427,7 +414,6 @@
 
   <script>
     const filtreGroupe = document.getElementById("filtreGroupe");
-    const filtreMembre = document.getElementById("filtreMembre");
     const filtreStatut = document.getElementById("filtreStatut");
 
     const lignes = document.querySelectorAll(
@@ -445,15 +431,11 @@
           filtreGroupe.value === "tous" ||
           ligne.dataset.groupe === filtreGroupe.value;
 
-        const bonMembre =
-          filtreMembre.value === "tous" ||
-          ligne.dataset.membre === filtreMembre.value;
-
         const bonStatut =
           filtreStatut.value === "tous" ||
           ligne.dataset.statut === filtreStatut.value;
 
-        const afficher = bonGroupe && bonMembre && bonStatut;
+        const afficher = bonGroupe && bonStatut;
 
         ligne.hidden = !afficher;
 
@@ -467,7 +449,6 @@
     }
 
     filtreGroupe.addEventListener("change", filtrerCotisations);
-    filtreMembre.addEventListener("change", filtrerCotisations);
     filtreStatut.addEventListener("change", filtrerCotisations);
 
     filtrerCotisations();
