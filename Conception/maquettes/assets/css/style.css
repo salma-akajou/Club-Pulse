@@ -5983,6 +5983,12 @@ button:focus-visible {
   white-space: normal;
 }
 
+.cp-admin-page .cp-admin-activity-tarif {
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
 .cp-admin-page .cp-admin-activity-count {
   font-size: 18px;
   font-weight: 700;
