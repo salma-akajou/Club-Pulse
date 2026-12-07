@@ -70,7 +70,8 @@ L’administrateur peut :
 - Gérer les activités sportives.
 - Gérer les groupes.
 - Ajouter, modifier et annuler des entraînements.
-- Enregistrer les cotisations dues.
+- Définir le tarif mensuel de chaque activité.
+- Générer les cotisations du mois pour les membres actifs d’une activité.
 - Enregistrer le paiement des cotisations.
 - Publier, modifier et supprimer des annonces.
 - Se déconnecter.
@@ -86,6 +87,7 @@ Chaque activité comporte :
 - Un nom.
 - Une description.
 - Une image de présentation.
+- Un tarif mensuel, servant de base aux cotisations générées pour cette activité.
 
 Exemples d’activités : fitness, football et basketball.
 
@@ -155,13 +157,13 @@ Le nom de l’entraîneur est renseigné dans la séance. Aucun espace de connex
 
 ### Suivi des cotisations
 
-L’administrateur enregistre les cotisations dues par les membres.
+Chaque activité possède un tarif mensuel. L’administrateur choisit une activité, un mois et une échéance : une cotisation est alors générée pour chaque membre actif d’un groupe de cette activité qui n’en possède pas déjà une pour ce mois, avec pour montant le tarif mensuel de l’activité.
 
 Chaque cotisation comporte :
 
 - Le membre concerné.
-- La période concernée.
-- Le montant.
+- La période concernée (le mois).
+- Le montant, repris du tarif mensuel de l’activité au moment de la génération.
 - La date d’échéance.
 - Le statut.
 - La date de paiement lorsque le règlement est enregistré.
@@ -247,7 +249,7 @@ L’administrateur dispose de pages dédiées à la gestion des demandes d’adh
 | Détail d’un groupe | Informations du groupe et liste de ses membres |
 | Gestion des entraînements | Consultation du planning, ajout, modification et annulation des séances |
 | Gestion des cotisations | Consultation des cotisations dues et des règlements enregistrés |
-| Ajout / modification d’une cotisation | Membre concerné, période, montant et échéance |
+| Génération des cotisations du mois | Choix d’une activité, d’un mois et d’une échéance ; création d’une cotisation pour chaque membre actif concerné qui n’en possède pas déjà une |
 | Enregistrement d’un paiement | Passage de la cotisation au statut payé et saisie de la date de paiement |
 | Gestion des annonces | Création, modification et suppression des annonces |
 
@@ -274,9 +276,11 @@ Les formulaires de modification reprennent les formulaires d’ajout avec les in
 - L’heure de fin d’une séance doit être postérieure à l’heure de début.
 - Deux entraînements d’un même groupe ne peuvent pas se chevaucher.
 - Une séance annulée reste identifiable dans le planning.
-- Le montant d’une cotisation doit être strictement positif.
+- Le tarif mensuel d’une activité doit être strictement positif.
+- Le montant d’une cotisation est fixé au tarif mensuel de l’activité au moment de sa génération et reste inchangé si ce tarif est modifié ensuite.
+- Les cotisations d’un mois sont générées collectivement pour les membres actifs d’une activité.
 - Une cotisation est réglée en une seule fois.
-- Une même cotisation ne peut pas être créée plusieurs fois pour un même membre et une même période.
+- Une même cotisation ne peut pas être générée plusieurs fois pour un même membre et un même mois.
 - Une cotisation payée possède une date de paiement.
 - Une cotisation non payée ne possède pas de date de paiement.
 - Une cotisation non payée dont l’échéance est dépassée peut être signalée comme étant en retard.
@@ -305,7 +309,7 @@ Les formulaires de modification reprennent les formulaires d’ajout avec les in
 3. L’administrateur examine et accepte sa demande.
 4. Son compte est créé automatiquement et affecté au groupe Fitness débutants.
 5. Lina se connecte avec son e-mail et son mot de passe, puis consulte les entraînements de son groupe.
-6. L’administrateur enregistre une cotisation avec son montant et son échéance.
+6. L’administrateur génère les cotisations du mois pour l’activité Fitness ; Lina reçoit la sienne avec son échéance.
 7. Lina règle sa cotisation au club.
 8. L’administrateur enregistre le paiement.
 9. Lina retrouve sa cotisation marquée comme payée.

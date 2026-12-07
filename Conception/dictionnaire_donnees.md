@@ -10,6 +10,7 @@ Ce dictionnaire décrit, pour chaque entité de l'application (Activité, Groupe
 | nom | Texte | 100 | Non nul | Nom de l'activité (ex. « Fitness », « Football ») |
 | description | Texte long | - | Non nul | Présentation de l'activité |
 | image | Texte | 255 | Nul | Chemin de l'image de présentation |
+| tarif_mensuel | Décimal | - | Non nul, > 0 | Tarif mensuel appliqué aux cotisations générées pour cette activité |
 
 ## GROUPE
 
@@ -84,14 +85,18 @@ Règle de gestion : deux entraînements d'un même groupe ne peuvent pas se chev
 | Champ | Type | Taille | Contraintes | Description |
 |---|---|---|---|---|
 | id_cotisation | Entier | - | Clé primaire, auto-incrément | Identifiant unique de la cotisation |
-| periode | Texte | 20 | Non nul | Période concernée (ex. « 2026-2027 », « Octobre 2026 ») |
-| montant | Décimal | - | Non nul, > 0 | Montant dû, en euros |
+| periode | Date | - | Non nul | Mois concerné, stocké comme le premier jour du mois (ex. `2026-12-01` pour « Décembre 2026 ») |
+| montant | Décimal | - | Non nul, > 0 | Montant dû, en euros — repris du tarif mensuel de l'activité au moment de la génération |
 | date_echeance | Date | - | Non nul | Date limite de règlement |
 | statut | Enuméré | - | Non nul (non payée / payée) | Statut de règlement |
 | date_paiement | Date | - | Nul ; obligatoire si statut = payée, sinon nul | Date d'enregistrement du paiement |
 | id_membre | Entier | - | Clé étrangère → UTILISATEUR, non nul | Membre concerné par la cotisation |
 
-Contrainte d'unicité : le couple (id_membre, periode) doit être unique (une seule cotisation par membre et par période).
+Contrainte d'unicité : le couple (id_membre, periode) doit être unique (une seule cotisation par membre et par mois).
+
+Règles de gestion :
+- Les cotisations d'un mois sont générées collectivement : l'administrateur choisit une activité, un mois et une échéance ; une cotisation est créée pour chaque membre actif dont le groupe appartient à cette activité et qui n'en possède pas déjà une pour ce mois.
+- Le montant est fixé au tarif mensuel de l'activité au moment de la génération ; il reste inchangé si le tarif est modifié ensuite.
 
 ## ANNONCE
 

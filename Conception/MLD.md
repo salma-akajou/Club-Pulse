@@ -2,7 +2,7 @@
 
 Convention : clé primaire en **gras**, clé étrangère précédée de `#`.
 
-**ACTIVITE** (**id_activite**, nom, description, image)
+**ACTIVITE** (**id_activite**, nom, description, image, tarif_mensuel)
 
 **GROUPE** (**id_groupe**, nom, #id_activite)
 - `#id_activite` : non nul
@@ -19,6 +19,7 @@ Convention : clé primaire en **gras**, clé étrangère précédée de `#`.
 - `#id_groupe` : non nul
 
 **COTISATION** (**id_cotisation**, periode, montant, date_echeance, statut, date_paiement, #id_membre)
+- `periode` : type Date, stockée comme le premier jour du mois concerné (ex. `2026-12-01` pour « Décembre 2026 »)
 - Contrainte unique : (id_membre, periode)
 - `#id_membre` : non nul, référence vers UTILISATEUR (rôle membre)
 

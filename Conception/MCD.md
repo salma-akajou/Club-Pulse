@@ -6,7 +6,7 @@ Ce document décrit les entités de l'application, leurs propriétés, ainsi que
 
 | Entité | Identifiant | Autres propriétés |
 |---|---|---|
-| ACTIVITE | id_activite | nom, description, image |
+| ACTIVITE | id_activite | nom, description, image, tarif_mensuel |
 | GROUPE | id_groupe | nom |
 | UTILISATEUR | id_utilisateur | nom, prenom, email, telephone, mot_de_passe, role, est_actif, date_creation |
 | DEMANDE_ADHESION | id_demande | nom, prenom, email, telephone, mot_de_passe, statut, motif_refus, date_demande, date_traitement |
@@ -39,8 +39,10 @@ La cardinalité notée à côté d'une entité indique, pour une occurrence de c
 - Un compte désactivé ne peut plus se connecter ; ses données sont conservées.
 - L'heure de fin d'un entraînement doit être postérieure à l'heure de début ; deux entraînements d'un même groupe ne peuvent pas se chevaucher.
 - Une séance annulée reste identifiable dans le planning (statut « annulé », pas de suppression).
-- Le montant d'une cotisation doit être strictement positif.
-- Une seule cotisation par couple (membre, période) — l'association DOIT ne porte pas directement cette contrainte ; elle est garantie par une unicité au niveau de la table COTISATION.
+- Le tarif mensuel d'une activité doit être strictement positif.
+- Le montant d'une cotisation est fixé, au moment de sa génération, d'après le tarif mensuel de l'activité du membre (via son groupe) ; il reste ensuite inchangé si ce tarif est modifié.
+- Les cotisations d'un mois sont générées collectivement pour les membres actifs d'une activité ; seule l'affectation actuelle du membre à son groupe est prise en compte, sans historique des affectations passées.
+- Une seule cotisation par couple (membre, mois) — l'association DOIT ne porte pas directement cette contrainte ; elle est garantie par une unicité au niveau de la table COTISATION.
 - Statut « payée » ⇒ date_paiement obligatoire. Statut « non payée » ⇒ date_paiement nulle.
 - Les annonces de visibilité « membres » ne sont accessibles qu'aux utilisateurs connectés et à l'administrateur.
 

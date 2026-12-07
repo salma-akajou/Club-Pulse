@@ -7537,15 +7537,7 @@ button:focus-visible {
 }
 
 .cp-admin-page .cp-admin-payment-period {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  line-height: 1.5;
-}
-
-.cp-admin-page .cp-admin-payment-period > span {
-  color: var(--admin-muted);
-  font-size: 11px;
+  font-weight: 500;
 }
 
 /* Statuts */

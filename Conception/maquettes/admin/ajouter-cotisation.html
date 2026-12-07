@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Ajouter une cotisation — Club Pulse</title>
+  <title>Générer les cotisations du mois — Club Pulse</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -118,9 +118,10 @@
 
     <header class="cp-admin-header">
       <div>
-        <h1>Ajouter une cotisation</h1>
+        <h1>Générer les cotisations du mois</h1>
         <p>
-          Renseignez la cotisation et son éventuel règlement au club.
+          Choisissez une activité, un mois et une échéance pour créer
+          les cotisations des membres actifs concernés.
         </p>
       </div>
 
@@ -148,7 +149,7 @@
 
         <div class="cp-admin-form-heading">
           <i class="bi bi-wallet2" aria-hidden="true"></i>
-          <h2 id="titre-formulaire">Informations de la cotisation</h2>
+          <h2 id="titre-formulaire">Informations de la génération</h2>
         </div>
 
         <p class="cp-admin-form-intro">
@@ -159,84 +160,42 @@
 
         <form id="formCotisation" method="post">
 
-          <!-- MEMBRE -->
+          <!-- ACTIVITÉ -->
           <div class="cp-admin-form-field">
-            <label for="membre" class="form-label">
-              Membre <span aria-hidden="true">*</span>
+            <label for="activite" class="form-label">
+              Activité <span aria-hidden="true">*</span>
             </label>
 
             <select
-              id="membre"
-              name="id_utilisateur"
+              id="activite"
+              name="id_activite"
               class="form-select"
               required
             >
               <option value="" selected disabled>
-                Sélectionnez un membre
+                Sélectionnez une activité
               </option>
 
-              <option value="1">Lina Morel</option>
-              <option value="2">Sarah Martin</option>
-              <option value="3">Yanis Bernard</option>
-              <option value="4">Emma Dubois</option>
-              <option value="5">Lucas Petit</option>
+              <option value="1">Fitness</option>
+              <option value="2">Football</option>
+              <option value="3">Basketball</option>
             </select>
           </div>
 
           <div class="row">
 
-            <!-- DÉBUT DE PÉRIODE -->
+            <!-- MOIS -->
             <div class="col-md-6">
               <div class="cp-admin-form-field">
-                <label for="date_debut" class="form-label">
-                  Date de début de période
-                  <span aria-hidden="true">*</span>
+                <label for="periode" class="form-label">
+                  Mois <span aria-hidden="true">*</span>
                 </label>
 
                 <input
-                  type="date"
-                  id="date_debut"
-                  name="date_debut"
+                  type="month"
+                  id="periode"
+                  name="periode"
                   class="form-control"
-                  required
-                >
-              </div>
-            </div>
-
-            <!-- FIN DE PÉRIODE -->
-            <div class="col-md-6">
-              <div class="cp-admin-form-field">
-                <label for="date_fin" class="form-label">
-                  Date de fin de période
-                  <span aria-hidden="true">*</span>
-                </label>
-
-                <input
-                  type="date"
-                  id="date_fin"
-                  name="date_fin"
-                  class="form-control"
-                  required
-                >
-              </div>
-            </div>
-
-            <!-- MONTANT -->
-            <div class="col-md-6">
-              <div class="cp-admin-form-field">
-                <label for="montant" class="form-label">
-                  Montant (€)
-                  <span aria-hidden="true">*</span>
-                </label>
-
-                <input
-                  type="number"
-                  id="montant"
-                  name="montant"
-                  class="form-control"
-                  placeholder="Ex. : 30,00"
-                  min="0.01"
-                  step="0.01"
                   required
                 >
               </div>
@@ -262,48 +221,12 @@
 
           </div>
 
-          <!-- STATUT -->
-          <div class="cp-admin-form-field">
-            <label for="statut" class="form-label">
-              Statut <span aria-hidden="true">*</span>
-            </label>
-
-            <select
-              id="statut"
-              name="statut"
-              class="form-select"
-              aria-describedby="aide-statut"
-              required
-            >
-              <option value="NON_PAYEE" selected>Non payée</option>
-              <option value="PAYEE">Payée</option>
-            </select>
-
-            <p id="aide-statut" class="cp-admin-form-hint">
-              La date de paiement est obligatoire
-              pour une cotisation payée.
-            </p>
-          </div>
-
-          <!-- VISIBLE UNIQUEMENT SI PAYÉE -->
-          <div
-            id="blocDatePaiement"
-            class="cp-admin-form-field"
-            hidden
-          >
-            <label for="date_paiement" class="form-label">
-              Date de paiement
-              <span aria-hidden="true">*</span>
-            </label>
-
-            <input
-              type="date"
-              id="date_paiement"
-              name="date_paiement"
-              class="form-control"
-              disabled
-            >
-          </div>
+          <p class="cp-admin-form-hint">
+            Une cotisation sera créée pour chaque membre actif d&rsquo;un
+            groupe de cette activité qui n&rsquo;en possède pas déjà une
+            pour le mois choisi, avec pour montant le tarif mensuel de
+            l&rsquo;activité.
+          </p>
 
           <!-- ACTIONS -->
           <div class="cp-admin-form-actions">
@@ -312,7 +235,7 @@
             </a>
 
             <button type="submit" class="cp-admin-orange-button">
-              Ajouter la cotisation
+              Générer les cotisations
             </button>
           </div>
 
@@ -322,8 +245,8 @@
             role="status"
             hidden
           >
-            Aperçu uniquement : la cotisation n&rsquo;est pas enregistrée.
-            L&rsquo;enregistrement sera ajouté avec PHP.
+            Aperçu uniquement : aucune cotisation n&rsquo;est générée.
+            La génération sera ajoutée avec PHP.
           </p>
 
         </form>
@@ -339,47 +262,7 @@
   </div>
 
   <script>
-    const statut = document.getElementById("statut");
-    const blocPaiement = document.getElementById("blocDatePaiement");
-    const datePaiement = document.getElementById("date_paiement");
-
-    const dateDebut = document.getElementById("date_debut");
-    const dateFin = document.getElementById("date_fin");
-
-    // Affiche la date de paiement seulement si la cotisation est payée.
-    function actualiserPaiement() {
-      const estPayee = statut.value === "PAYEE";
-
-      blocPaiement.hidden = !estPayee;
-      datePaiement.disabled = !estPayee;
-      datePaiement.required = estPayee;
-
-      if (!estPayee) {
-        datePaiement.value = "";
-      }
-    }
-
-    // La période doit se terminer à la date de début ou après.
-    function verifierPeriode() {
-      const periodeInvalide =
-        dateDebut.value !== "" &&
-        dateFin.value !== "" &&
-        dateFin.value < dateDebut.value;
-
-      dateFin.setCustomValidity(
-        periodeInvalide
-          ? "La fin de période doit être égale ou postérieure au début."
-          : ""
-      );
-    }
-
-    statut.addEventListener("change", actualiserPaiement);
-    dateDebut.addEventListener("input", verifierPeriode);
-    dateFin.addEventListener("input", verifierPeriode);
-
-    actualiserPaiement();
-
-    // Maquette uniquement : aucun enregistrement réel.
+    // Maquette uniquement : aucune génération réelle.
     document.getElementById("formCotisation").addEventListener(
       "submit",
       function (event) {

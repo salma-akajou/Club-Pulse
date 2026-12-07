@@ -61,7 +61,8 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 | Modifier un entraînement | Should have |
 | Annuler un entraînement | Must have |
 | Consulter les cotisations dues et réglées | Must have |
-| Enregistrer une cotisation due | Must have |
+| Définir un tarif mensuel pour chaque activité | Must have |
+| Générer les cotisations du mois pour les membres actifs d'une activité | Must have |
 | Enregistrer le paiement d'une cotisation | Must have |
 | Publier une annonce | Must have |
 | Modifier une annonce | Should have |
@@ -94,8 +95,9 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 - Chaque entraînement concerne un seul groupe ; l'heure de fin doit être postérieure à l'heure de début.
 - Deux entraînements d'un même groupe ne peuvent pas se chevaucher.
 - Une séance annulée reste identifiable dans le planning.
-- Le montant d'une cotisation doit être strictement positif.
-- Une même cotisation ne peut pas être créée plusieurs fois pour un même membre et une même période.
+- Le tarif mensuel d'une activité doit être strictement positif ; le montant d'une cotisation reprend ce tarif au moment de sa génération et reste ensuite inchangé si le tarif est modifié.
+- La génération des cotisations d'un mois ne concerne que les membres actifs du groupe appartenant à l'activité choisie.
+- Une même cotisation ne peut pas être générée plusieurs fois pour un même membre et un même mois.
 - Une cotisation payée possède une date de paiement ; une cotisation non payée n'en possède pas.
 - Une activité liée à des groupes ne peut pas être supprimée ; un groupe contenant des membres ou des entraînements ne peut pas être supprimé.
 - Les annonces réservées aux membres ne sont pas accessibles aux visiteurs.
