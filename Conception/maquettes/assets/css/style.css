@@ -7459,3 +7459,188 @@ button:focus-visible {
     gap: 20px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — GESTION DES COTISATIONS
+================================================== */
+
+.cp-admin-page .cp-admin-payments-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Filtres et ajout */
+
+.cp-admin-page .cp-admin-payments-toolbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cp-admin-page .cp-admin-payments-filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.cp-admin-page .cp-admin-payments-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.cp-admin-page .cp-admin-payments-filter label {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-payments-filter .form-select {
+  width: 225px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 38px 10px 13px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+}
+
+.cp-admin-page .cp-admin-payments-filter .form-select:focus {
+  border-color: var(--admin-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* Tableau */
+
+.cp-admin-page .cp-admin-payments-table {
+  min-width: 960px;
+}
+
+.cp-admin-page .cp-admin-payments-table th,
+.cp-admin-page .cp-admin-payments-table td {
+  padding: 15px 12px;
+  font-size: 13px;
+}
+
+.cp-admin-page .cp-admin-payment-name,
+.cp-admin-page .cp-admin-payment-amount {
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-payment-period {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.cp-admin-page .cp-admin-payment-period > span {
+  color: var(--admin-muted);
+  font-size: 11px;
+}
+
+/* Statuts */
+
+.cp-admin-page .cp-admin-payment-paid {
+  background: #dff3dc;
+  color: #23652b;
+}
+
+.cp-admin-page .cp-admin-payment-unpaid {
+  background: #ffeadb;
+  color: #a53d0f;
+}
+
+/* Modifier */
+
+.cp-admin-page .cp-admin-payment-edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 33px;
+  border: 1px solid var(--admin-navy);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--admin-navy);
+  font-size: 19px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-admin-payment-edit:hover {
+  background: #edf1f6;
+  color: var(--admin-orange-text);
+}
+
+/* Filtrage */
+
+.cp-admin-page .cp-admin-payments-table tr[hidden] {
+  display: none;
+}
+
+.cp-admin-page .cp-admin-payments-table .cp-admin-payments-empty {
+  padding: 30px 15px;
+  color: var(--admin-muted);
+  text-align: center;
+  white-space: normal;
+}
+
+/* Information */
+
+.cp-admin-page .cp-admin-payments-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 20px;
+}
+
+.cp-admin-page .cp-admin-payments-note i {
+  flex-shrink: 0;
+  color: var(--admin-navy);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.cp-admin-page .cp-admin-payments-note p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-payments-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-admin-payments-toolbar,
+  .cp-admin-page .cp-admin-payments-filters {
+    align-items: stretch;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-payments-filter .form-select {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-payments-toolbar > .cp-admin-orange-button {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-payments-note p {
+    font-size: 12px;
+  }
+}
