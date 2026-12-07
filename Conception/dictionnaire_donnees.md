@@ -9,7 +9,7 @@ Ce dictionnaire décrit, pour chaque entité de l'application (Activité, Groupe
 | id_activite | Entier | - | Clé primaire, auto-incrément | Identifiant unique de l'activité sportive |
 | nom | Texte | 100 | Non nul | Nom de l'activité (ex. « Fitness », « Football ») |
 | description | Texte long | - | Non nul | Présentation de l'activité |
-| image | Texte | 255 | Nul | Chemin de l'image de présentation |
+| image | Texte | 255 | Non nul | Chemin de l'image de présentation |
 | tarif_mensuel | Décimal | - | Non nul, > 0 | Tarif mensuel appliqué aux cotisations générées pour cette activité |
 
 ## GROUPE
