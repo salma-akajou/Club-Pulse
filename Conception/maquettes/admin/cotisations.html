@@ -149,6 +149,20 @@
         <div class="cp-admin-payments-filters">
 
           <div class="cp-admin-payments-filter">
+            <label for="filtreGroupe">Groupe</label>
+
+            <select id="filtreGroupe" class="form-select">
+              <option value="tous">Tous les groupes</option>
+              <option value="1">Fitness — Groupe 1</option>
+              <option value="2">Fitness — Groupe 2</option>
+              <option value="3">Football — Groupe 1</option>
+              <option value="4">Football — Groupe 2</option>
+              <option value="5">Basketball — Groupe 1</option>
+              <option value="6">Basketball — Groupe 2</option>
+            </select>
+          </div>
+
+          <div class="cp-admin-payments-filter">
             <label for="filtreMembre">Membre</label>
 
             <select id="filtreMembre" class="form-select">
@@ -212,7 +226,7 @@
             <tbody id="listeCotisations">
 
               <!-- LINA : DÉCEMBRE -->
-              <tr data-membre="1" data-statut="non_payee">
+              <tr data-membre="1" data-groupe="1" data-statut="non_payee">
                 <td class="cp-admin-payment-name">Lina Morel</td>
                 <td>
                   <time
@@ -245,7 +259,7 @@
               </tr>
 
               <!-- SARAH : DÉCEMBRE -->
-              <tr data-membre="2" data-statut="payee">
+              <tr data-membre="2" data-groupe="1" data-statut="payee">
                 <td class="cp-admin-payment-name">Sarah Martin</td>
                 <td>
                   <time
@@ -278,7 +292,7 @@
               </tr>
 
               <!-- YANIS : DÉCEMBRE -->
-              <tr data-membre="3" data-statut="non_payee">
+              <tr data-membre="3" data-groupe="3" data-statut="non_payee">
                 <td class="cp-admin-payment-name">Yanis Bernard</td>
                 <td>
                   <time
@@ -311,7 +325,7 @@
               </tr>
 
               <!-- EMMA : DÉCEMBRE -->
-              <tr data-membre="4" data-statut="payee">
+              <tr data-membre="4" data-groupe="6" data-statut="payee">
                 <td class="cp-admin-payment-name">Emma Dubois</td>
                 <td>
                   <time
@@ -344,7 +358,7 @@
               </tr>
 
               <!-- LINA : NOVEMBRE -->
-              <tr data-membre="1" data-statut="payee">
+              <tr data-membre="1" data-groupe="1" data-statut="payee">
                 <td class="cp-admin-payment-name">Lina Morel</td>
                 <td>
                   <time
@@ -412,6 +426,7 @@
   </div>
 
   <script>
+    const filtreGroupe = document.getElementById("filtreGroupe");
     const filtreMembre = document.getElementById("filtreMembre");
     const filtreStatut = document.getElementById("filtreStatut");
 
@@ -426,6 +441,10 @@
       let nombreVisible = 0;
 
       lignes.forEach(function (ligne) {
+        const bonGroupe =
+          filtreGroupe.value === "tous" ||
+          ligne.dataset.groupe === filtreGroupe.value;
+
         const bonMembre =
           filtreMembre.value === "tous" ||
           ligne.dataset.membre === filtreMembre.value;
@@ -434,7 +453,7 @@
           filtreStatut.value === "tous" ||
           ligne.dataset.statut === filtreStatut.value;
 
-        const afficher = bonMembre && bonStatut;
+        const afficher = bonGroupe && bonMembre && bonStatut;
 
         ligne.hidden = !afficher;
 
@@ -447,6 +466,7 @@
       resultat.textContent = nombreVisible + " cotisation(s) affichée(s).";
     }
 
+    filtreGroupe.addEventListener("change", filtrerCotisations);
     filtreMembre.addEventListener("change", filtrerCotisations);
     filtreStatut.addEventListener("change", filtrerCotisations);
 
