@@ -6897,3 +6897,168 @@ button:focus-visible {
     gap: 20px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — DÉTAIL D'UNE DEMANDE
+================================================== */
+
+.cp-admin-page .cp-request-detail-page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 23px;
+}
+
+.cp-admin-page .cp-request-detail-page > .cp-admin-text-link {
+  align-self: flex-start;
+}
+
+/* Informations du candidat */
+
+.cp-admin-page .cp-request-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 35px;
+  margin: 0;
+}
+
+.cp-admin-page .cp-request-details > div {
+  display: grid;
+  grid-template-columns: 145px minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--admin-border);
+}
+
+.cp-admin-page .cp-request-details dt {
+  color: var(--admin-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-request-details dd {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Cartes de décision */
+
+.cp-admin-page .cp-request-decision-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 25px;
+}
+
+.cp-admin-page .cp-request-decision-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 15px;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.cp-admin-page .cp-request-decision-title i {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+  font-size: 29px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-request-decision-intro {
+  margin: 0 0 22px;
+  color: var(--admin-muted);
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-request-decision-form {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.cp-admin-page .cp-request-decision-form textarea.form-control {
+  min-height: 110px;
+}
+
+.cp-admin-page .cp-request-decision-button {
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Bouton de refus */
+
+.cp-admin-page .cp-request-refuse-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: 11px 17px;
+  border: 1.5px solid var(--admin-navy);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  cursor: pointer;
+}
+
+.cp-admin-page .cp-request-refuse-button:hover {
+  background: var(--admin-navy);
+  color: #ffffff;
+}
+
+.cp-admin-page .cp-request-decision-button:focus-visible {
+  outline: 3px solid var(--admin-orange);
+  outline-offset: 4px;
+}
+
+/* Tablettes */
+
+@media (max-width: 1199.98px) {
+  .cp-admin-page .cp-request-details {
+    column-gap: 23px;
+  }
+
+  .cp-admin-page .cp-request-details > div {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-request-detail-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-request-details {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-admin-page .cp-request-decision-card {
+    padding: 20px;
+  }
+
+  .cp-admin-page .cp-request-decision-title {
+    gap: 10px;
+    font-size: 29px;
+  }
+
+  .cp-admin-page .cp-request-decision-title i {
+    font-size: 25px;
+  }
+}
