@@ -7062,3 +7062,161 @@ button:focus-visible {
     font-size: 25px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — GESTION DES MEMBRES
+================================================== */
+
+.cp-admin-page .cp-admin-members-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Recherche et filtres */
+
+.cp-admin-page .cp-members-filters .form-label {
+  margin-bottom: 8px;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-members-filters .form-control,
+.cp-admin-page .cp-members-filters .form-select {
+  min-height: 44px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-members-filters .form-control {
+  padding: 10px 13px;
+}
+
+.cp-admin-page .cp-members-filters .form-select {
+  padding: 10px 38px 10px 13px;
+}
+
+.cp-admin-page .cp-members-filters .form-control:focus,
+.cp-admin-page .cp-members-filters .form-select:focus {
+  border-color: var(--admin-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* Tableau */
+
+.cp-admin-page .cp-members-table {
+  min-width: 850px;
+}
+
+.cp-admin-page .cp-members-table th,
+.cp-admin-page .cp-members-table td {
+  padding: 16px 13px;
+}
+
+.cp-admin-page .cp-member-name-cell {
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-account-active {
+  background: #dff3dc;
+  color: #23652b;
+}
+
+.cp-admin-page .cp-account-disabled {
+  background: #e8ebef;
+  color: #505b69;
+}
+
+/* Actions */
+
+.cp-admin-page .cp-member-row-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+
+.cp-admin-page .cp-member-edit-button,
+.cp-admin-page .cp-member-power-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #ffffff;
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cp-admin-page .cp-member-edit-button {
+  background: var(--admin-navy);
+}
+
+.cp-admin-page .cp-member-edit-button:hover {
+  background: #2b3c59;
+  color: #ffffff;
+}
+
+.cp-admin-page .cp-member-power-button {
+  background: #c74716;
+}
+
+.cp-admin-page .cp-member-power-button:hover {
+  background: #a93a10;
+}
+
+.cp-admin-page .cp-member-reactivate {
+  background: #278038;
+}
+
+.cp-admin-page .cp-member-reactivate:hover {
+  background: #1d652b;
+}
+
+.cp-admin-page .cp-member-power-button:focus-visible {
+  outline: 3px solid var(--admin-orange);
+  outline-offset: 4px;
+}
+
+/* Information */
+
+.cp-admin-page .cp-members-note {
+  margin: 20px 0 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* Filtrage */
+
+.cp-admin-page .cp-members-table tr[hidden] {
+  display: none;
+}
+
+.cp-admin-page .cp-members-table .cp-members-empty {
+  padding: 30px 15px;
+  color: var(--admin-muted);
+  text-align: center;
+  white-space: normal;
+}
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-members-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-members-note {
+    font-size: 12px;
+  }
+}

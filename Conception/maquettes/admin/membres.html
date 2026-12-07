@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gestion des membres — Club Pulse</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="cp-admin-page">
+
+  <!-- BARRE LATÉRALE -->
+  <aside class="cp-admin-sidebar">
+
+    <div class="cp-admin-brand-wrap">
+      <a
+        href="tableau-de-bord.html"
+        class="cp-admin-brand"
+        aria-label="Club Pulse — Tableau de bord administrateur"
+      >
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="30" cy="8" r="4" fill="currentColor"/>
+          <path
+            d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <span>CLUB PULSE</span>
+      </a>
+
+      <p>Espace administrateur</p>
+    </div>
+
+    <nav class="cp-admin-navigation" aria-label="Navigation administrateur">
+
+      <a href="tableau-de-bord.html" class="cp-admin-nav-link">
+        <i class="bi bi-house-door" aria-hidden="true"></i>
+        <span>Tableau de bord</span>
+      </a>
+
+      <a href="activites.html" class="cp-admin-nav-link">
+        <i class="bi bi-grid" aria-hidden="true"></i>
+        <span>Activités</span>
+      </a>
+
+      <a href="groupes.html" class="cp-admin-nav-link">
+        <i class="bi bi-people" aria-hidden="true"></i>
+        <span>Groupes</span>
+      </a>
+
+      <a href="demandes-adhesion.html" class="cp-admin-nav-link">
+        <i class="bi bi-clipboard" aria-hidden="true"></i>
+        <span>Demandes d&rsquo;adhésion</span>
+      </a>
+
+      <a
+        href="membres.html"
+        class="cp-admin-nav-link active"
+        aria-current="page"
+      >
+        <i class="bi bi-person" aria-hidden="true"></i>
+        <span>Membres</span>
+      </a>
+
+      <a href="entrainements.html" class="cp-admin-nav-link">
+        <i class="bi bi-calendar-event" aria-hidden="true"></i>
+        <span>Entraînements</span>
+      </a>
+
+      <a href="cotisations.html" class="cp-admin-nav-link">
+        <i class="bi bi-wallet2" aria-hidden="true"></i>
+        <span>Cotisations</span>
+      </a>
+
+      <a href="annonces.html" class="cp-admin-nav-link">
+        <i class="bi bi-megaphone" aria-hidden="true"></i>
+        <span>Annonces</span>
+      </a>
+
+    </nav>
+
+    <div class="cp-admin-sidebar-bottom">
+      <a href="../public/accueil.html" class="cp-admin-nav-link">
+        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+        <span>Retour au site</span>
+      </a>
+
+      <a href="../public/connexion.html" class="cp-admin-nav-link">
+        <i class="bi bi-power" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </a>
+    </div>
+
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="cp-admin-main">
+
+    <header class="cp-admin-header">
+      <div>
+        <h1>Membres</h1>
+        <p>
+          Consultez les membres et gérez leur affectation et leur compte.
+        </p>
+      </div>
+
+      <div class="cp-admin-user">
+        <span class="cp-admin-avatar" aria-hidden="true">NB</span>
+
+        <div>
+          <strong>Nadia Benali</strong>
+          <span>Administratrice</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="cp-admin-members-page">
+
+      <!-- RECHERCHE ET FILTRES -->
+      <section
+        class="cp-admin-panel cp-members-filters"
+        aria-label="Rechercher et filtrer les membres"
+      >
+        <div class="row g-3">
+
+          <div class="col-lg-4">
+            <label for="rechercheMembre" class="form-label">
+              Recherche
+            </label>
+
+            <input
+              type="search"
+              id="rechercheMembre"
+              class="form-control"
+              placeholder="Rechercher un membre…"
+            >
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <label for="activiteMembre" class="form-label">
+              Activité
+            </label>
+
+            <select id="activiteMembre" class="form-select">
+              <option value="toutes">Toutes les activités</option>
+              <option value="fitness">Fitness</option>
+              <option value="football">Football</option>
+              <option value="basketball">Basketball</option>
+            </select>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <label for="statutMembre" class="form-label">
+              Statut du compte
+            </label>
+
+            <select id="statutMembre" class="form-select">
+              <option value="tous">Tous les statuts</option>
+              <option value="actif">Actif</option>
+              <option value="desactive">Désactivé</option>
+            </select>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- LISTE -->
+      <section class="cp-admin-panel" aria-labelledby="titre-membres">
+
+        <div class="cp-admin-panel-header">
+          <h2 id="titre-membres">Les membres du club</h2>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table cp-admin-table cp-members-table">
+
+            <caption class="visually-hidden">
+              Liste des membres, groupes et statuts des comptes.
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Nom complet</th>
+                <th scope="col">Adresse e-mail</th>
+                <th scope="col">Groupe</th>
+                <th scope="col">Statut</th>
+                <th scope="col" class="text-center">Actions</th>
+              </tr>
+            </thead>
+
+            <tbody id="listeMembres">
+
+              <tr data-activite="fitness" data-statut="actif">
+                <td class="cp-member-name-cell">Lina Morel</td>
+                <td>lina.morel@example.fr</td>
+                <td>Fitness — Groupe 1</td>
+                <td>
+                  <span class="cp-admin-badge cp-account-active">Actif</span>
+                </td>
+                <td>
+                  <div class="cp-member-row-actions">
+                    <a
+                      href="modifier-membre.html?id=1"
+                      class="cp-member-edit-button"
+                      aria-label="Modifier Lina Morel"
+                      title="Modifier"
+                    >
+                      <i class="bi bi-pencil" aria-hidden="true"></i>
+                    </a>
+
+                    <button
+                      type="button"
+                      class="cp-member-power-button"
+                      aria-label="Désactiver le compte de Lina Morel"
+                      title="Désactiver"
+                    >
+                      <i class="bi bi-power" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-activite="fitness" data-statut="actif">
+                <td class="cp-member-name-cell">Sarah Martin</td>
+                <td>sarah.martin@example.fr</td>
+                <td>Fitness — Groupe 1</td>
+                <td>
+                  <span class="cp-admin-badge cp-account-active">Actif</span>
+                </td>
+                <td>
+                  <div class="cp-member-row-actions">
+                    <a
+                      href="modifier-membre.html?id=2"
+                      class="cp-member-edit-button"
+                      aria-label="Modifier Sarah Martin"
+                      title="Modifier"
+                    >
+                      <i class="bi bi-pencil" aria-hidden="true"></i>
+                    </a>
+
+                    <button
+                      type="button"
+                      class="cp-member-power-button"
+                      aria-label="Désactiver le compte de Sarah Martin"
+                      title="Désactiver"
+                    >
+                      <i class="bi bi-power" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-activite="football" data-statut="actif">
+                <td class="cp-member-name-cell">Yanis Bernard</td>
+                <td>yanis.bernard@example.fr</td>
+                <td>Football — Groupe 1</td>
+                <td>
+                  <span class="cp-admin-badge cp-account-active">Actif</span>
+                </td>
+                <td>
+                  <div class="cp-member-row-actions">
+                    <a
+                      href="modifier-membre.html?id=3"
+                      class="cp-member-edit-button"
+                      aria-label="Modifier Yanis Bernard"
+                      title="Modifier"
+                    >
+                      <i class="bi bi-pencil" aria-hidden="true"></i>
+                    </a>
+
+                    <button
+                      type="button"
+                      class="cp-member-power-button"
+                      aria-label="Désactiver le compte de Yanis Bernard"
+                      title="Désactiver"
+                    >
+                      <i class="bi bi-power" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-activite="basketball" data-statut="actif">
+                <td class="cp-member-name-cell">Emma Dubois</td>
+                <td>emma.dubois@example.fr</td>
+                <td>Basketball — Groupe 2</td>
+                <td>
+                  <span class="cp-admin-badge cp-account-active">Actif</span>
+                </td>
+                <td>
+                  <div class="cp-member-row-actions">
+                    <a
+                      href="modifier-membre.html?id=4"
+                      class="cp-member-edit-button"
+                      aria-label="Modifier Emma Dubois"
+                      title="Modifier"
+                    >
+                      <i class="bi bi-pencil" aria-hidden="true"></i>
+                    </a>
+
+                    <button
+                      type="button"
+                      class="cp-member-power-button"
+                      aria-label="Désactiver le compte d&rsquo;Emma Dubois"
+                      title="Désactiver"
+                    >
+                      <i class="bi bi-power" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-activite="fitness" data-statut="desactive">
+                <td class="cp-member-name-cell">Lucas Petit</td>
+                <td>lucas.petit@example.fr</td>
+                <td>Fitness — Groupe 2</td>
+                <td>
+                  <span class="cp-admin-badge cp-account-disabled">
+                    Désactivé
+                  </span>
+                </td>
+                <td>
+                  <div class="cp-member-row-actions">
+                    <a
+                      href="modifier-membre.html?id=5"
+                      class="cp-member-edit-button"
+                      aria-label="Modifier Lucas Petit"
+                      title="Modifier"
+                    >
+                      <i class="bi bi-pencil" aria-hidden="true"></i>
+                    </a>
+
+                    <button
+                      type="button"
+                      class="cp-member-power-button cp-member-reactivate"
+                      aria-label="Activer le compte de Lucas Petit"
+                      title="Activer"
+                    >
+                      <i class="bi bi-power" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr id="aucunMembre" hidden>
+                <td colspan="5" class="cp-members-empty">
+                  Aucun membre ne correspond à votre recherche.
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+
+        <p
+          id="resultatMembres"
+          class="visually-hidden"
+          role="status"
+        ></p>
+
+        <p class="cp-members-note">
+          Les comptes désactivés conservent leurs données
+          et ne peuvent plus se connecter.
+        </p>
+
+        <p
+          id="messageCompte"
+          class="cp-admin-form-message"
+          role="status"
+          hidden
+        >
+          Aperçu uniquement : le statut du compte n&rsquo;a pas été modifié.
+          Cette action sera ajoutée avec PHP.
+        </p>
+
+      </section>
+
+    </main>
+
+    <footer class="cp-admin-footer">
+      <p>Club Pulse · Espace administrateur</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const recherche = document.getElementById("rechercheMembre");
+    const activite = document.getElementById("activiteMembre");
+    const statut = document.getElementById("statutMembre");
+
+    const lignes = document.querySelectorAll(
+      "#listeMembres tr[data-activite]"
+    );
+
+    const messageVide = document.getElementById("aucunMembre");
+    const resultat = document.getElementById("resultatMembres");
+
+    function filtrerMembres() {
+      const texte = recherche.value.trim().toLocaleLowerCase("fr");
+      let nombreVisible = 0;
+
+      lignes.forEach(function (ligne) {
+        const correspondRecherche =
+          ligne.cells[0].textContent.toLocaleLowerCase("fr").includes(texte) ||
+          ligne.cells[1].textContent.toLocaleLowerCase("fr").includes(texte);
+
+        const correspondActivite =
+          activite.value === "toutes" ||
+          ligne.dataset.activite === activite.value;
+
+        const correspondStatut =
+          statut.value === "tous" ||
+          ligne.dataset.statut === statut.value;
+
+        const afficher =
+          correspondRecherche && correspondActivite && correspondStatut;
+
+        ligne.hidden = !afficher;
+
+        if (afficher) {
+          nombreVisible++;
+        }
+      });
+
+      messageVide.hidden = nombreVisible > 0;
+      resultat.textContent = nombreVisible + " membre(s) affiché(s).";
+    }
+
+    recherche.addEventListener("input", filtrerMembres);
+    activite.addEventListener("change", filtrerMembres);
+    statut.addEventListener("change", filtrerMembres);
+
+    document.querySelectorAll(".cp-member-power-button").forEach(
+      function (bouton) {
+        bouton.addEventListener("click", function () {
+          document.getElementById("messageCompte").hidden = false;
+        });
+      }
+    );
+
+    filtrerMembres();
+  </script>
+
+</body>
+</html>
