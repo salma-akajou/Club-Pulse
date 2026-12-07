@@ -23,7 +23,7 @@ Convention : clé primaire en **gras**, clé étrangère précédée de `#`.
 - Contrainte unique : (id_membre, periode)
 - `#id_membre` : non nul, référence vers UTILISATEUR (rôle membre)
 
-**ANNONCE** (**id_annonce**, titre, contenu, date_publication, visibilite)
+**ANNONCE** (**id_annonce**, titre, contenu, image, date_publication, visibilite)
 
 ## Règles de passage appliquées
 

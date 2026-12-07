@@ -105,5 +105,6 @@ Règles de gestion :
 | id_annonce | Entier | - | Clé primaire, auto-incrément | Identifiant unique de l'annonce |
 | titre | Texte | 150 | Non nul | Titre de l'annonce |
 | contenu | Texte long | - | Non nul | Contenu de l'annonce |
+| image | Texte | 255 | Non nul | Chemin de la photo illustrant l'annonce |
 | date_publication | Date/heure | - | Non nul | Date de publication |
 | visibilite | Enuméré | - | Non nul (publique / membres) | Public pouvant consulter l'annonce |

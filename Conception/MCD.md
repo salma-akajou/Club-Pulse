@@ -12,7 +12,7 @@ Ce document décrit les entités de l'application, leurs propriétés, ainsi que
 | DEMANDE_ADHESION | id_demande | nom, prenom, email, telephone, mot_de_passe, statut, motif_refus, date_demande, date_traitement |
 | ENTRAINEMENT | id_entrainement | date_seance, heure_debut, heure_fin, lieu, nom_entraineur, statut |
 | COTISATION | id_cotisation | periode, montant, date_echeance, statut, date_paiement |
-| ANNONCE | id_annonce | titre, contenu, date_publication, visibilite |
+| ANNONCE | id_annonce | titre, contenu, image, date_publication, visibilite |
 
 ## Associations et cardinalités
 

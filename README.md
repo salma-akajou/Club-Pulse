@@ -187,6 +187,7 @@ Chaque annonce comporte :
 
 - Un titre.
 - Un contenu.
+- Une photo.
 - Une date de publication.
 - Une visibilité.
 
