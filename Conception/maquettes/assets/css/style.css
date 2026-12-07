@@ -7667,3 +7667,187 @@ button:focus-visible {
     gap: 20px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — GESTION DES ANNONCES
+================================================== */
+
+.cp-admin-page .cp-admin-news-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Filtre et ajout */
+
+.cp-admin-page .cp-admin-news-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cp-admin-page .cp-admin-news-filter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cp-admin-page .cp-admin-news-filter label {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-admin-news-filter .form-select {
+  width: 275px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 38px 10px 13px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-admin-news-filter .form-select:focus {
+  border-color: var(--admin-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* Tableau */
+
+.cp-admin-page .cp-admin-news-table {
+  min-width: 740px;
+}
+
+.cp-admin-page .cp-admin-news-table th,
+.cp-admin-page .cp-admin-news-table td {
+  padding: 17px 14px;
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-admin-news-table th:first-child {
+  width: 42%;
+}
+
+.cp-admin-page .cp-admin-news-table .cp-admin-news-title {
+  min-width: 250px;
+  font-weight: 600;
+  white-space: normal;
+}
+
+/* Visibilité */
+
+.cp-admin-page .cp-news-public {
+  background: #dff3dc;
+  color: #23652b;
+}
+
+.cp-admin-page .cp-news-members {
+  background: #e0edff;
+  color: #22599b;
+}
+
+/* Actions */
+
+.cp-admin-page .cp-admin-news-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cp-admin-page .cp-news-edit,
+.cp-admin-page .cp-news-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cp-admin-page .cp-news-edit {
+  background: var(--admin-navy);
+}
+
+.cp-admin-page .cp-news-edit:hover {
+  background: #2b3c59;
+  color: #ffffff;
+}
+
+.cp-admin-page .cp-news-delete {
+  background: #c74716;
+}
+
+.cp-admin-page .cp-news-delete:hover {
+  background: #a93a10;
+}
+
+.cp-admin-page .cp-news-delete:focus-visible {
+  outline: 3px solid var(--admin-orange);
+  outline-offset: 4px;
+}
+
+/* Filtrage */
+
+.cp-admin-page .cp-admin-news-table tr[hidden] {
+  display: none;
+}
+
+.cp-admin-page .cp-admin-news-table .cp-admin-news-empty {
+  padding: 30px 15px;
+  color: var(--admin-muted);
+  text-align: center;
+  white-space: normal;
+}
+
+/* Information */
+
+.cp-admin-page .cp-admin-news-note {
+  margin: 20px 0 0;
+  color: var(--admin-muted);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-news-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-admin-news-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .cp-admin-page .cp-admin-news-filter {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cp-admin-page .cp-admin-news-filter .form-select,
+  .cp-admin-page .cp-admin-news-toolbar .cp-admin-orange-button {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-admin-news-note {
+    font-size: 12px;
+  }
+}
