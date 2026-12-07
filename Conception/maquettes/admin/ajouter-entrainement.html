@@ -277,10 +277,22 @@
             >
           </div>
 
-          <p class="cp-training-form-note">
-            La séance sera créée avec le statut
-            <strong>Prévu</strong>.
-          </p>
+          <!-- STATUT -->
+          <div class="cp-admin-form-field">
+            <label for="statut" class="form-label">
+              Statut <span aria-hidden="true">*</span>
+            </label>
+
+            <select
+              id="statut"
+              name="statut"
+              class="form-select"
+              required
+            >
+              <option value="prevu" selected>Prévu</option>
+              <option value="annule">Annulé</option>
+            </select>
+          </div>
 
           <!-- ACTIONS -->
           <div class="cp-admin-form-actions">

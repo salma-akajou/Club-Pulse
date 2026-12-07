@@ -7454,25 +7454,8 @@ button:focus-visible {
   max-width: 1100px;
 }
 
-.cp-admin-page .cp-training-form-note {
-  margin: 0 0 24px;
-  color: var(--admin-muted);
-  font-size: 14px;
-  font-style: italic;
-  line-height: 1.7;
-}
-
-.cp-admin-page .cp-training-form-note strong {
-  color: var(--admin-navy);
-  font-weight: 600;
-}
-
 @media (max-width: 575.98px) {
   .cp-admin-page .cp-training-form-page {
     gap: 20px;
-  }
-
-  .cp-admin-page .cp-training-form-note {
-    font-size: 13px;
   }
 }
