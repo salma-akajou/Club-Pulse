@@ -6570,3 +6570,222 @@ button:focus-visible {
     gap: 20px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — DÉTAIL DU GROUPE ADMINISTRATEUR
+================================================== */
+
+.cp-admin-page .cp-admin-group-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+/* Informations du groupe */
+
+.cp-admin-page .cp-group-detail-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.cp-admin-page .cp-group-detail-identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.cp-admin-page .cp-group-detail-identity > i {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+  font-size: 43px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-group-detail-identity > div {
+  min-width: 0;
+  padding-left: 20px;
+  border-left: 1px solid var(--admin-border);
+}
+
+.cp-admin-page .cp-group-detail-identity h2 {
+  margin: 0 0 10px;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(30px, 3vw, 41px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.1;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.cp-admin-page .cp-group-detail-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 17px;
+  color: var(--admin-muted);
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-group-detail-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 7px;
+  background: #e8edf4;
+  color: var(--admin-navy);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Modifier */
+
+.cp-admin-page .cp-group-detail-edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 43px;
+  padding: 10px 17px;
+  border: 1px solid var(--admin-orange-text);
+  border-radius: 7px;
+  color: var(--admin-orange-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-group-detail-edit:hover {
+  background: #fff0e6;
+  color: var(--admin-orange-text);
+}
+
+/* Liste des membres */
+
+.cp-admin-page .cp-group-detail-section-heading {
+  margin-bottom: 20px;
+}
+
+.cp-admin-page .cp-group-detail-section-heading h2,
+.cp-admin-page .cp-group-detail-planning-info h2 {
+  margin: 0 0 7px;
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 33px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.cp-admin-page .cp-group-detail-section-heading p,
+.cp-admin-page .cp-group-detail-planning-info p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-group-detail-table {
+  min-width: 650px;
+}
+
+.cp-admin-page .cp-group-detail-table th,
+.cp-admin-page .cp-group-detail-table td {
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+/* Planning */
+
+.cp-admin-page .cp-group-detail-planning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.cp-admin-page .cp-group-detail-planning-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cp-admin-page .cp-group-detail-planning-info > i {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+  font-size: 40px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-group-detail-planning-info > div {
+  padding-left: 20px;
+  border-left: 1px solid var(--admin-border);
+}
+
+.cp-admin-page .cp-group-detail-planning-info h2 {
+  font-size: 29px;
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-group-detail {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-group-detail-identity {
+    gap: 14px;
+  }
+
+  .cp-admin-page .cp-group-detail-identity > i {
+    font-size: 35px;
+  }
+
+  .cp-admin-page .cp-group-detail-identity > div {
+    padding-left: 14px;
+  }
+
+  .cp-admin-page .cp-group-detail-identity h2 {
+    font-size: 30px;
+  }
+
+  .cp-admin-page .cp-group-detail-meta {
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  .cp-admin-page .cp-group-detail-edit,
+  .cp-admin-page .cp-group-detail-planning .cp-admin-orange-button {
+    width: 100%;
+  }
+
+  .cp-admin-page .cp-group-detail-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .cp-admin-page .cp-group-detail-planning-info {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .cp-admin-page .cp-group-detail-planning-info > div {
+    padding-left: 14px;
+  }
+
+  .cp-admin-page .cp-group-detail-planning-info > i {
+    font-size: 33px;
+  }
+
+  .cp-admin-page .cp-group-detail-planning-info h2 {
+    font-size: 27px;
+  }
+
+  .cp-admin-page .cp-group-detail-planning-info p {
+    font-size: 13px;
+  }
+}
