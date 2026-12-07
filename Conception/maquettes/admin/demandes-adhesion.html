@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Demandes d&rsquo;adhésion — Club Pulse</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="cp-admin-page">
+
+  <!-- BARRE LATÉRALE -->
+  <aside class="cp-admin-sidebar">
+
+    <div class="cp-admin-brand-wrap">
+      <a
+        href="tableau-de-bord.html"
+        class="cp-admin-brand"
+        aria-label="Club Pulse — Tableau de bord administrateur"
+      >
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="30" cy="8" r="4" fill="currentColor"/>
+          <path
+            d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <span>CLUB PULSE</span>
+      </a>
+
+      <p>Espace administrateur</p>
+    </div>
+
+    <nav class="cp-admin-navigation" aria-label="Navigation administrateur">
+
+      <a href="tableau-de-bord.html" class="cp-admin-nav-link">
+        <i class="bi bi-house-door" aria-hidden="true"></i>
+        <span>Tableau de bord</span>
+      </a>
+
+      <a href="activites.html" class="cp-admin-nav-link">
+        <i class="bi bi-grid" aria-hidden="true"></i>
+        <span>Activités</span>
+      </a>
+
+      <a href="groupes.html" class="cp-admin-nav-link">
+        <i class="bi bi-people" aria-hidden="true"></i>
+        <span>Groupes</span>
+      </a>
+
+      <a
+        href="demandes-adhesion.html"
+        class="cp-admin-nav-link active"
+        aria-current="page"
+      >
+        <i class="bi bi-clipboard" aria-hidden="true"></i>
+        <span>Demandes d&rsquo;adhésion</span>
+      </a>
+
+      <a href="membres.html" class="cp-admin-nav-link">
+        <i class="bi bi-person" aria-hidden="true"></i>
+        <span>Membres</span>
+      </a>
+
+      <a href="entrainements.html" class="cp-admin-nav-link">
+        <i class="bi bi-calendar-event" aria-hidden="true"></i>
+        <span>Entraînements</span>
+      </a>
+
+      <a href="cotisations.html" class="cp-admin-nav-link">
+        <i class="bi bi-wallet2" aria-hidden="true"></i>
+        <span>Cotisations</span>
+      </a>
+
+      <a href="annonces.html" class="cp-admin-nav-link">
+        <i class="bi bi-megaphone" aria-hidden="true"></i>
+        <span>Annonces</span>
+      </a>
+
+    </nav>
+
+    <div class="cp-admin-sidebar-bottom">
+
+      <a href="../public/accueil.html" class="cp-admin-nav-link">
+        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+        <span>Retour au site</span>
+      </a>
+
+      <!-- Maquette : retour à la connexion -->
+      <a href="../public/connexion.html" class="cp-admin-nav-link">
+        <i class="bi bi-power" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </a>
+
+    </div>
+  </aside>
+
+  <!-- CONTENU -->
+  <div class="cp-admin-main">
+
+    <header class="cp-admin-header">
+      <div>
+        <h1>Demandes d&rsquo;adhésion</h1>
+        <p>
+          Consultez les demandes et ouvrez leur détail pour les traiter.
+        </p>
+      </div>
+
+      <div class="cp-admin-user">
+        <span class="cp-admin-avatar" aria-hidden="true">NB</span>
+
+        <div>
+          <strong>Nadia Benali</strong>
+          <span>Administratrice</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="cp-admin-requests-page">
+
+      <!-- FILTRES -->
+      <section
+        class="cp-admin-panel cp-requests-filters"
+        aria-label="Filtrer les demandes"
+      >
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <label for="filtreActivite" class="form-label">
+              Activité
+            </label>
+
+            <select id="filtreActivite" class="form-select">
+              <option value="toutes">Toutes les activités</option>
+              <option value="fitness">Fitness</option>
+              <option value="football">Football</option>
+              <option value="basketball">Basketball</option>
+            </select>
+          </div>
+
+          <div class="col-md-6">
+            <label for="filtreStatut" class="form-label">
+              Statut
+            </label>
+
+            <select id="filtreStatut" class="form-select">
+              <option value="tous">Tous les statuts</option>
+              <option value="en_attente">En attente</option>
+              <option value="acceptee">Acceptée</option>
+              <option value="refusee">Refusée</option>
+            </select>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TABLEAU -->
+      <section
+        class="cp-admin-panel"
+        aria-labelledby="titre-demandes"
+      >
+
+        <div class="cp-admin-panel-header">
+          <h2 id="titre-demandes">Les demandes reçues</h2>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table cp-admin-table cp-requests-table">
+
+            <caption class="visually-hidden">
+              Demandes d&rsquo;adhésion au club et leur statut de traitement.
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Nom complet</th>
+                <th scope="col">Adresse e-mail</th>
+                <th scope="col">Activité</th>
+                <th scope="col">Date</th>
+                <th scope="col">Statut</th>
+                <th scope="col" class="text-center">Action</th>
+              </tr>
+            </thead>
+
+            <tbody id="listeDemandes">
+
+              <tr data-activite="fitness" data-statut="en_attente">
+                <td class="cp-request-name">Sarah Martin</td>
+                <td>sarah.martin@example.fr</td>
+                <td>Fitness</td>
+                <td>
+                  <time datetime="2026-12-03">03/12/2026</time>
+                </td>
+                <td>
+                  <span class="cp-admin-badge cp-request-pending">
+                    En attente
+                  </span>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=1"
+                    class="cp-request-view"
+                    aria-label="Consulter la demande de Sarah Martin"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-activite="football" data-statut="en_attente">
+                <td class="cp-request-name">Yanis Bernard</td>
+                <td>yanis.bernard@example.fr</td>
+                <td>Football</td>
+                <td>
+                  <time datetime="2026-12-02">02/12/2026</time>
+                </td>
+                <td>
+                  <span class="cp-admin-badge cp-request-pending">
+                    En attente
+                  </span>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=2"
+                    class="cp-request-view"
+                    aria-label="Consulter la demande de Yanis Bernard"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-activite="basketball" data-statut="en_attente">
+                <td class="cp-request-name">Emma Dubois</td>
+                <td>emma.dubois@example.fr</td>
+                <td>Basketball</td>
+                <td>
+                  <time datetime="2026-12-01">01/12/2026</time>
+                </td>
+                <td>
+                  <span class="cp-admin-badge cp-request-pending">
+                    En attente
+                  </span>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=3"
+                    class="cp-request-view"
+                    aria-label="Consulter la demande d&rsquo;Emma Dubois"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-activite="fitness" data-statut="acceptee">
+                <td class="cp-request-name">Lina Morel</td>
+                <td>lina.morel@example.fr</td>
+                <td>Fitness</td>
+                <td>
+                  <time datetime="2026-11-28">28/11/2026</time>
+                </td>
+                <td>
+                  <span class="cp-admin-badge cp-request-accepted">
+                    Acceptée
+                  </span>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=4"
+                    class="cp-request-view"
+                    aria-label="Consulter la demande de Lina Morel"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-activite="fitness" data-statut="refusee">
+                <td class="cp-request-name">Lucas Petit</td>
+                <td>lucas.petit@example.fr</td>
+                <td>Fitness</td>
+                <td>
+                  <time datetime="2026-11-27">27/11/2026</time>
+                </td>
+                <td>
+                  <span class="cp-admin-badge cp-request-refused">
+                    Refusée
+                  </span>
+                </td>
+                <td class="text-center">
+                  <a
+                    href="detail-demande.html?id=5"
+                    class="cp-request-view"
+                    aria-label="Consulter la demande de Lucas Petit"
+                    title="Consulter"
+                  >
+                    <i class="bi bi-eye" aria-hidden="true"></i>
+                  </a>
+                </td>
+              </tr>
+
+              <tr id="aucuneDemande" hidden>
+                <td colspan="6" class="cp-requests-empty">
+                  Aucune demande pour les filtres sélectionnés.
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+
+        <p
+          id="resultatDemandes"
+          class="visually-hidden"
+          role="status"
+        ></p>
+
+      </section>
+
+    </main>
+
+    <footer class="cp-admin-footer">
+      <p>Club Pulse · Espace administrateur</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const filtreActivite = document.getElementById("filtreActivite");
+    const filtreStatut = document.getElementById("filtreStatut");
+
+    const lignes = document.querySelectorAll(
+      "#listeDemandes tr[data-activite]"
+    );
+
+    const messageVide = document.getElementById("aucuneDemande");
+    const resultat = document.getElementById("resultatDemandes");
+
+    function filtrerDemandes() {
+      let nombreVisible = 0;
+
+      lignes.forEach(function (ligne) {
+        const bonneActivite =
+          filtreActivite.value === "toutes" ||
+          ligne.dataset.activite === filtreActivite.value;
+
+        const bonStatut =
+          filtreStatut.value === "tous" ||
+          ligne.dataset.statut === filtreStatut.value;
+
+        const afficher = bonneActivite && bonStatut;
+
+        ligne.hidden = !afficher;
+
+        if (afficher) {
+          nombreVisible++;
+        }
+      });
+
+      messageVide.hidden = nombreVisible > 0;
+      resultat.textContent = nombreVisible + " demande(s) affichée(s).";
+    }
+
+    filtreActivite.addEventListener("change", filtrerDemandes);
+    filtreStatut.addEventListener("change", filtrerDemandes);
+
+    filtrerDemandes();
+  </script>
+
+</body>
+</html>

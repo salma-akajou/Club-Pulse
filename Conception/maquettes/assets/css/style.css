@@ -6789,3 +6789,111 @@ button:focus-visible {
     font-size: 13px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — DEMANDES D'ADHÉSION
+================================================== */
+
+.cp-admin-page .cp-admin-requests-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Filtres */
+
+.cp-admin-page .cp-requests-filters .form-label {
+  margin-bottom: 8px;
+  color: var(--admin-navy);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-admin-page .cp-requests-filters .form-select {
+  min-height: 44px;
+  padding: 10px 38px 10px 13px;
+  border: 1px solid #c5cfdd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--admin-navy);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.cp-admin-page .cp-requests-filters .form-select:focus {
+  border-color: var(--admin-orange);
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(243 101 43 / 12%);
+}
+
+/* Tableau */
+
+.cp-admin-page .cp-requests-table {
+  min-width: 850px;
+}
+
+.cp-admin-page .cp-requests-table th,
+.cp-admin-page .cp-requests-table td {
+  padding: 15px 13px;
+}
+
+.cp-admin-page .cp-request-name {
+  font-weight: 600;
+}
+
+/* Statuts */
+
+.cp-admin-page .cp-request-pending {
+  background: #ffeadb;
+  color: #a53d0f;
+}
+
+.cp-admin-page .cp-request-accepted {
+  background: #dff3dc;
+  color: #23652b;
+}
+
+.cp-admin-page .cp-request-refused {
+  background: #e8ebef;
+  color: #505b69;
+}
+
+/* Consulter */
+
+.cp-admin-page .cp-request-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 33px;
+  border: 1px solid var(--admin-navy);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--admin-navy);
+  font-size: 21px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-request-view:hover {
+  background: #edf1f6;
+  color: var(--admin-orange-text);
+}
+
+/* Aucun résultat */
+
+.cp-admin-page .cp-requests-table tr[hidden] {
+  display: none;
+}
+
+.cp-admin-page .cp-requests-table .cp-requests-empty {
+  padding: 30px 15px;
+  color: var(--admin-muted);
+  text-align: center;
+  white-space: normal;
+}
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-admin-requests-page {
+    gap: 20px;
+  }
+}
