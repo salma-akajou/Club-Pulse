@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Modifier un membre — Club Pulse</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="cp-admin-page">
+
+  <!-- BARRE LATÉRALE -->
+  <aside class="cp-admin-sidebar">
+
+    <div class="cp-admin-brand-wrap">
+      <a
+        href="tableau-de-bord.html"
+        class="cp-admin-brand"
+        aria-label="Club Pulse — Tableau de bord administrateur"
+      >
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="30" cy="8" r="4" fill="currentColor"/>
+          <path
+            d="M11 17L21 13L30 18L39 15M24 15L19 27L29 31L24 42M19 27L12 35L5 38"
+            stroke="currentColor"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <span>CLUB PULSE</span>
+      </a>
+
+      <p>Espace administrateur</p>
+    </div>
+
+    <nav class="cp-admin-navigation" aria-label="Navigation administrateur">
+
+      <a href="tableau-de-bord.html" class="cp-admin-nav-link">
+        <i class="bi bi-house-door" aria-hidden="true"></i>
+        <span>Tableau de bord</span>
+      </a>
+
+      <a href="activites.html" class="cp-admin-nav-link">
+        <i class="bi bi-grid" aria-hidden="true"></i>
+        <span>Activités</span>
+      </a>
+
+      <a href="groupes.html" class="cp-admin-nav-link">
+        <i class="bi bi-people" aria-hidden="true"></i>
+        <span>Groupes</span>
+      </a>
+
+      <a href="demandes-adhesion.html" class="cp-admin-nav-link">
+        <i class="bi bi-clipboard" aria-hidden="true"></i>
+        <span>Demandes d&rsquo;adhésion</span>
+      </a>
+
+      <a href="membres.html" class="cp-admin-nav-link active">
+        <i class="bi bi-person" aria-hidden="true"></i>
+        <span>Membres</span>
+      </a>
+
+      <a href="entrainements.html" class="cp-admin-nav-link">
+        <i class="bi bi-calendar-event" aria-hidden="true"></i>
+        <span>Entraînements</span>
+      </a>
+
+      <a href="cotisations.html" class="cp-admin-nav-link">
+        <i class="bi bi-wallet2" aria-hidden="true"></i>
+        <span>Cotisations</span>
+      </a>
+
+      <a href="annonces.html" class="cp-admin-nav-link">
+        <i class="bi bi-megaphone" aria-hidden="true"></i>
+        <span>Annonces</span>
+      </a>
+
+    </nav>
+
+    <div class="cp-admin-sidebar-bottom">
+      <a href="../public/accueil.html" class="cp-admin-nav-link">
+        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+        <span>Retour au site</span>
+      </a>
+
+      <a href="../public/connexion.html" class="cp-admin-nav-link">
+        <i class="bi bi-power" aria-hidden="true"></i>
+        <span>Déconnexion</span>
+      </a>
+    </div>
+
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="cp-admin-main">
+
+    <header class="cp-admin-header">
+      <div>
+        <h1>Modifier un membre</h1>
+        <p>
+          Mettez à jour les coordonnées et l&rsquo;affectation du membre.
+        </p>
+      </div>
+
+      <div class="cp-admin-user">
+        <span class="cp-admin-avatar" aria-hidden="true">NB</span>
+
+        <div>
+          <strong>Nadia Benali</strong>
+          <span>Administratrice</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="cp-edit-member-page">
+
+      <a href="membres.html" class="cp-admin-text-link">
+        <span aria-hidden="true">←</span>
+        Retour aux membres
+      </a>
+
+      <section
+        class="cp-admin-panel cp-admin-form-panel"
+        aria-label="Modifier les informations du membre"
+      >
+
+        <form id="formModifierMembre" method="post">
+
+          <!-- COORDONNÉES -->
+          <fieldset class="cp-edit-member-section">
+
+            <legend class="cp-edit-member-legend">
+              <i class="bi bi-person-fill" aria-hidden="true"></i>
+              Informations du membre
+            </legend>
+
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <div class="cp-admin-form-field">
+                  <label for="nom" class="form-label">
+                    Nom <span aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    type="text"
+                    id="nom"
+                    name="nom"
+                    class="form-control"
+                    value="Morel"
+                    autocomplete="family-name"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="cp-admin-form-field">
+                  <label for="prenom" class="form-label">
+                    Prénom <span aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    type="text"
+                    id="prenom"
+                    name="prenom"
+                    class="form-control"
+                    value="Lina"
+                    autocomplete="given-name"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="cp-admin-form-field">
+                  <label for="email" class="form-label">
+                    Adresse e-mail <span aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    value="lina.morel@example.fr"
+                    autocomplete="email"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="cp-admin-form-field">
+                  <label for="telephone" class="form-label">
+                    Téléphone <span aria-hidden="true">*</span>
+                  </label>
+
+                  <input
+                    type="tel"
+                    id="telephone"
+                    name="telephone"
+                    class="form-control"
+                    value="06 12 34 56 78"
+                    autocomplete="tel"
+                    required
+                  >
+                </div>
+              </div>
+
+            </div>
+          </fieldset>
+
+          <!-- GROUPE -->
+          <fieldset class="cp-edit-member-section">
+
+            <legend class="cp-edit-member-legend">
+              <i class="bi bi-people-fill" aria-hidden="true"></i>
+              Affectation au groupe
+            </legend>
+
+            <div class="cp-admin-form-field">
+              <label for="groupe" class="form-label">
+                Groupe <span aria-hidden="true">*</span>
+              </label>
+
+              <select
+                id="groupe"
+                name="id_groupe"
+                class="form-select"
+                aria-describedby="aide-groupe"
+                required
+              >
+                <optgroup label="Fitness">
+                  <option value="1" selected>Fitness — Groupe 1</option>
+                  <option value="2">Fitness — Groupe 2</option>
+                </optgroup>
+
+                <optgroup label="Football">
+                  <option value="3">Football — Groupe 1</option>
+                  <option value="4">Football — Groupe 2</option>
+                </optgroup>
+
+                <optgroup label="Basketball">
+                  <option value="5">Basketball — Groupe 1</option>
+                  <option value="6">Basketball — Groupe 2</option>
+                </optgroup>
+              </select>
+
+              <p id="aide-groupe" class="cp-admin-form-hint">
+                Chaque membre appartient à un seul groupe.
+              </p>
+            </div>
+
+          </fieldset>
+
+          <!-- ACTIONS -->
+          <div class="cp-admin-form-actions">
+            <a href="membres.html" class="cp-admin-form-cancel">
+              Annuler
+            </a>
+
+            <button type="submit" class="cp-admin-orange-button">
+              Enregistrer les modifications
+            </button>
+          </div>
+
+          <p
+            id="messageModification"
+            class="cp-admin-form-message"
+            role="status"
+            hidden
+          >
+            Aperçu uniquement : les modifications ne sont pas enregistrées.
+            L&rsquo;enregistrement sera ajouté avec PHP.
+          </p>
+
+        </form>
+
+      </section>
+
+    </main>
+
+    <footer class="cp-admin-footer">
+      <p>Club Pulse · Espace administrateur</p>
+    </footer>
+
+  </div>
+
+  <script>
+    // Maquette uniquement : aucun enregistrement réel.
+    document.getElementById("formModifierMembre").addEventListener(
+      "submit",
+      function (event) {
+        event.preventDefault();
+        document.getElementById("messageModification").hidden = false;
+      }
+    );
+  </script>
+
+</body>
+</html>

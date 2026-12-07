@@ -7220,3 +7220,72 @@ button:focus-visible {
     font-size: 12px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — MODIFIER UN MEMBRE
+================================================== */
+
+.cp-admin-page .cp-edit-member-page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 23px;
+}
+
+.cp-admin-page .cp-edit-member-section {
+  min-width: 0;
+  margin: 0 0 18px;
+  padding: 0;
+  border: none;
+}
+
+.cp-admin-page .cp-edit-member-legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  float: none;
+  width: 100%;
+  margin: 0 0 23px;
+  padding: 0 0 15px;
+  border-bottom: 1px solid var(--admin-border);
+  color: var(--admin-navy);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 31px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.cp-admin-page .cp-edit-member-legend i {
+  flex-shrink: 0;
+  color: var(--admin-orange);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.cp-admin-page .cp-edit-member-section .cp-admin-form-field {
+  margin-bottom: 12px;
+}
+
+.cp-admin-page .cp-edit-member-page .cp-admin-form-actions {
+  margin-top: 10px;
+}
+
+/* Téléphones */
+
+@media (max-width: 575.98px) {
+  .cp-admin-page .cp-edit-member-page {
+    gap: 20px;
+  }
+
+  .cp-admin-page .cp-edit-member-legend {
+    gap: 10px;
+    margin-bottom: 19px;
+    font-size: 27px;
+  }
+
+  .cp-admin-page .cp-edit-member-legend i {
+    font-size: 25px;
+  }
+}
