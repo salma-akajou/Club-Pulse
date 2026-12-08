@@ -7877,3 +7877,34 @@ button:focus-visible {
     gap: 20px;
   }
 }
+
+/* ==================================================
+   CLUB PULSE — RÉSUMÉ D'UNE COTISATION (MODIFICATION)
+================================================== */
+
+.cp-admin-page .cp-cotisation-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin: 18px 0 24px;
+  padding: 18px 20px;
+  border: 1px solid var(--admin-border);
+  border-radius: 10px;
+  background: var(--admin-background);
+}
+
+.cp-admin-page .cp-cotisation-summary dt {
+  margin: 0 0 4px;
+  color: var(--admin-muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cp-admin-page .cp-cotisation-summary dd {
+  margin: 0;
+  color: var(--admin-navy);
+  font-size: 15px;
+  font-weight: 600;
+}
