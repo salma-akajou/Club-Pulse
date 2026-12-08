@@ -16,7 +16,7 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 | Consulter le détail d'une activité | Must have |
 | Consulter les annonces publiques | Must have |
 | Consulter le détail d'une annonce publique | Should have |
-| Consulter la page « À propos » | Could have |
+| Consulter la section « À propos » sur la page d'accueil | Could have |
 | Envoyer une demande d'adhésion | Must have |
 | Accéder à la page de connexion | Must have |
 | Consulter le statut de sa demande d'adhésion (en se connectant avec l'e-mail et le mot de passe choisis) | Must have |

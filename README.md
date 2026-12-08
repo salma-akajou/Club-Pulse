@@ -87,9 +87,10 @@ Chaque activité comporte :
 - Un nom.
 - Une description.
 - Une image de présentation.
-- Un tarif mensuel, servant de base aux cotisations générées pour cette activité.
 
 Exemples d’activités : fitness, football et basketball.
+
+L’administrateur définit en plus un tarif mensuel par activité, non affiché côté visiteur, qui sert de base aux cotisations générées pour ses membres.
 
 Une activité peut être organisée en plusieurs groupes, par exemple **Fitness débutants** et **Fitness intermédiaires**.
 
@@ -232,7 +233,8 @@ L’administrateur dispose de pages dédiées à la gestion des demandes d’adh
 | Détail d’une annonce | Lecture du contenu d’une annonce publique |
 | Demande d’adhésion | Formulaire pour demander à rejoindre le club |
 | Connexion | Authentification des membres et de l’administrateur, et consultation du statut d’une demande d’adhésion |
-| À propos | Présentation du club et de son fonctionnement |
+
+La section « À propos », accessible depuis le menu, présente le club et son fonctionnement directement sur la page d’accueil.
 
 ### Espace membre
 
@@ -254,7 +256,7 @@ L’administrateur dispose de pages dédiées à la gestion des demandes d’adh
 | Demandes d’adhésion | Liste des demandes et filtres par statut |
 | Détail d’une demande | Consultation, acceptation avec attribution d’un groupe, ou refus avec motif |
 | Gestion des membres | Consultation, modification, activation et désactivation des comptes |
-| Création / modification d’un membre | Informations personnelles, compte et affectation à un groupe |
+| Modification d’un membre | Informations personnelles et affectation à un groupe |
 | Gestion des activités | Ajout, modification et suppression des activités inutilisées |
 | Gestion des groupes | Création, modification et suppression des groupes inutilisés |
 | Détail d’un groupe | Informations du groupe et liste de ses membres |

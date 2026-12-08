@@ -28,7 +28,7 @@ Ce dictionnaire décrit, pour chaque entité de l'application (Activité, Groupe
 | nom | Texte | 50 | Non nul | Nom de l'utilisateur |
 | prenom | Texte | 50 | Non nul | Prénom de l'utilisateur |
 | email | Texte | 100 | Non nul, unique | Adresse e-mail, utilisée pour la connexion |
-| telephone | Texte | 20 | Nul | Numéro de téléphone |
+| telephone | Texte | 20 | Non nul | Numéro de téléphone |
 | mot_de_passe | Texte | 255 | Non nul | Mot de passe haché |
 | role | Enuméré | - | Non nul (administrateur / membre) | Rôle de l'utilisateur dans l'application |
 | est_actif | Booléen | - | Non nul, vrai par défaut | Indique si le compte est actif ou désactivé |
