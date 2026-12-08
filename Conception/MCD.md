@@ -35,7 +35,7 @@ La cardinalité notée à côté d'une entité indique, pour une occurrence de c
 - Seul un utilisateur de rôle administrateur peut participer à l'association TRAITE ou être rattaché à une DEMANDE_ADHESION comme traitant.
 - Statut « en attente » ⇒ traitant, date_traitement et motif_refus nuls. Statut « acceptée » ou « refusée » ⇒ traitant et date_traitement obligatoires. Statut « refusée » ⇒ motif_refus obligatoire ; statut « acceptée » ⇒ motif_refus nul.
 - Une demande « acceptée » ne peut être à l'origine que d'un seul compte utilisateur (association CREE à cardinalité maximale 1 des deux côtés).
-- Le demandeur choisit son mot de passe dès l'envoi de la demande, mais ne peut se connecter qu'une fois celle-ci acceptée.
+- Le demandeur choisit son mot de passe dès l'envoi de la demande ; il peut se connecter avec ces identifiants pour consulter le statut de sa demande, mais n'accède à l'espace membre qu'une fois celle-ci acceptée.
 - Un compte désactivé ne peut plus se connecter ; ses données sont conservées.
 - L'heure de fin d'un entraînement doit être postérieure à l'heure de début ; deux entraînements d'un même groupe ne peuvent pas se chevaucher.
 - Une séance annulée reste identifiable dans le planning (statut « annulé », pas de suppression).

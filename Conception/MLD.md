@@ -38,7 +38,7 @@ Convention : clé primaire en **gras**, clé étrangère précédée de `#`.
 Règles de gestion associées :
 - `UTILISATEUR.id_groupe` et `UTILISATEUR.id_demande` ne sont renseignés que si `role` = membre ; `DEMANDE_ADHESION.id_traitant` doit référencer un utilisateur de rôle administrateur. Ces contrôles de cohérence sur le rôle ne peuvent pas être exprimés par une simple clé étrangère : ils devront être vérifiés au niveau de l'application.
 - Lorsqu'une demande passe au statut « acceptée » ou « refusée », `id_traitant` et `date_traitement` deviennent obligatoires ; `motif_refus` est obligatoire uniquement en cas de refus et doit rester nul en cas d'acceptation.
-- Le demandeur choisit son mot de passe dès l'envoi de la demande, mais ne peut se connecter qu'une fois celle-ci acceptée et son compte créé.
+- Le demandeur choisit son mot de passe dès l'envoi de la demande ; il peut se connecter avec ces identifiants pour consulter le statut de sa demande (en attente, refusée avec motif, ou acceptée), mais n'accède à l'espace membre qu'une fois celle-ci acceptée et son compte créé.
 - Lorsqu'une cotisation passe au statut « payée », `date_paiement` devient obligatoire ; elle reste nulle tant que le statut est « non payée ».
 
 ## Correspondance avec les tables MySQL

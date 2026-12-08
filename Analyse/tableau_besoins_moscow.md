@@ -19,6 +19,7 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 | Consulter la page « À propos » | Could have |
 | Envoyer une demande d'adhésion | Must have |
 | Accéder à la page de connexion | Must have |
+| Consulter le statut de sa demande d'adhésion (en se connectant avec l'e-mail et le mot de passe choisis) | Must have |
 
 ## Membre
 
@@ -82,7 +83,7 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 ## Règles de gestion associées
 
 - Une demande d'adhésion ne crée pas automatiquement un compte à l'envoi ; seul l'administrateur peut l'accepter ou la refuser.
-- Le demandeur choisit son mot de passe dès l'envoi de la demande, mais ne peut se connecter qu'une fois celle-ci acceptée.
+- Le demandeur choisit son mot de passe dès l'envoi de la demande ; il peut se connecter avec ces identifiants pour consulter le statut de sa demande, mais n'accède à l'espace membre qu'une fois celle-ci acceptée.
 - Un motif est obligatoire en cas de refus d'une demande.
 - Une demande acceptée ne peut être utilisée qu'une seule fois pour créer un compte.
 - Chaque compte possède une adresse e-mail unique.

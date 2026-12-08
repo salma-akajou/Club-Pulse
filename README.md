@@ -112,7 +112,17 @@ La demande est ensuite examinée par l’administrateur.
 | Acceptée | La demande est acceptée ; le compte du membre est créé automatiquement et affecté à un groupe. |
 | Refusée | La demande n’est pas acceptée ; un motif de refus est enregistré. |
 
-L’envoi d’une demande ne crée pas automatiquement un compte. Le demandeur ne peut pas se connecter tant que sa demande n’a pas été acceptée.
+L’envoi d’une demande ne crée pas automatiquement un compte.
+
+Pour connaître l’état de sa demande, le demandeur se connecte avec l’e-mail et le mot de passe choisis lors de l’envoi, sur la même page de connexion que les membres et l’administrateur :
+
+| Statut de la demande | Ce qui s’affiche après la connexion |
+|---|---|
+| En attente | Un message indiquant que la demande est en cours de traitement. |
+| Refusée | Un message indiquant le refus, avec le motif complet renseigné par l’administrateur. |
+| Acceptée | L’accès direct à l’espace membre et à son tableau de bord. |
+
+Après l’envoi du formulaire, un message invite le demandeur à se connecter avec ces identifiants pour suivre l’état de sa demande.
 
 Après acceptation, le compte du membre est créé automatiquement avec l’e-mail et le mot de passe renseignés dans la demande, et affecté à un groupe de l’activité retenue. Le membre se connecte ensuite avec ces identifiants.
 
@@ -221,7 +231,7 @@ L’administrateur dispose de pages dédiées à la gestion des demandes d’adh
 | Annonces publiques | Liste des annonces accessibles aux visiteurs |
 | Détail d’une annonce | Lecture du contenu d’une annonce publique |
 | Demande d’adhésion | Formulaire pour demander à rejoindre le club |
-| Connexion | Authentification des membres et de l’administrateur |
+| Connexion | Authentification des membres et de l’administrateur, et consultation du statut d’une demande d’adhésion |
 | À propos | Présentation du club et de son fonctionnement |
 
 ### Espace membre
@@ -261,7 +271,7 @@ Les formulaires de modification reprennent les formulaires d’ajout avec les in
 ## Règles de fonctionnement
 
 - Une demande d’adhésion ne crée pas automatiquement un compte.
-- Le demandeur choisit son mot de passe dès l’envoi de la demande, mais ne peut se connecter qu’une fois celle-ci acceptée.
+- Le demandeur choisit son mot de passe dès l’envoi de la demande ; il peut se connecter avec ces identifiants pour consulter le statut de sa demande, mais n’accède à l’espace membre qu’une fois celle-ci acceptée.
 - Seul l’administrateur peut accepter ou refuser une demande.
 - Un motif est obligatoire en cas de refus.
 - Une demande acceptée ne peut être utilisée qu’une seule fois pour créer un compte.

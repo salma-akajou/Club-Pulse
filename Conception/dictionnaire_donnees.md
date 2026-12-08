@@ -63,7 +63,7 @@ Règles de gestion :
 - Statut « acceptée » ou « refusée » : id_traitant et date_traitement sont obligatoires.
 - Statut « refusée » : motif_refus est obligatoire. Statut « acceptée » : motif_refus doit être nul.
 - Une demande « acceptée » ne peut servir qu'une seule fois à créer un compte membre.
-- Le demandeur ne peut pas se connecter tant que sa demande n'est pas acceptée.
+- Le demandeur peut se connecter avec l'e-mail et le mot de passe choisis lors de l'envoi pour consulter le statut de sa demande (en attente, refusée avec motif, ou acceptée) ; il n'accède à l'espace membre qu'une fois celle-ci acceptée.
 
 ## ENTRAINEMENT
 
