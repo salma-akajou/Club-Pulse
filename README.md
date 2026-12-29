@@ -336,11 +336,11 @@ Le projet est développé en suivant les phases ci-dessous, dans l’ordre. Chaq
 |---|---|---|---|
 | 1. Analyse des besoins | Tableau des besoins priorisés selon la méthode MoSCoW | `Analyse/` | Fait |
 | 2. Conception des données | Dictionnaire des données, MCD et MLD en notation Merise | `Conception/` | Fait |
-| 3. Maquettage | Maquettes des pages principales et versions statiques HTML/CSS/Bootstrap | `Maquettes/` et `Conception/maquettes/` | À faire |
-| 4. Création de la base de données | Scripts SQL de création des tables et d’insertion des données de test à partir du MLD | `app/base_de_donnees/` | À faire |
-| 5. Développement | Code PHP MVC, accès aux données avec PDO et vues HTML/CSS/Bootstrap/JavaScript | `app/` | À faire |
-| 6. Tests | Scénarios de test manuels et vérification des règles de gestion | `Tests/` | À faire |
-| 7. Déploiement | Procédure de mise en ligne et plan de retour arrière | `Deploiement/` | À faire |
+| 3. Maquettage | Maquettes des pages principales et versions statiques HTML/CSS/Bootstrap | `Maquettes/` et `Conception/maquettes/` | Fait |
+| 4. Création de la base de données | Scripts SQL de création des tables et d’insertion des données de test à partir du MLD | `app/base_de_donnees/` | Fait |
+| 5. Développement | Code PHP MVC, accès aux données avec PDO et vues HTML/CSS/Bootstrap/JavaScript | `app/` | Fait |
+| 6. Tests | Scénarios de test manuels et vérification des règles de gestion | `Tests/` | Fait |
+| 7. Déploiement | Procédure de mise en ligne et plan de retour arrière | `Deploiement/` | Fait |
 | 8. Documentation et soutenance | Support de présentation finale | `Documentation/` | À faire |
 
 Chaque phase s’appuie sur la précédente :
@@ -410,6 +410,4 @@ Club-Pulse/
 
 ## État du projet
 
-Les fonctionnalités présentées dans ce document constituent le périmètre prévu de l’application.
-
-L’analyse détaillée, la conception des données, les maquettes, le développement, les tests et le déploiement restent à réaliser. Les statuts seront actualisés au fur et à mesure de l’avancement.
+Les fonctionnalités présentées dans ce document sont implémentées et fonctionnelles (phases 1 à 7, voir le tableau des phases ci-dessus). Reste à produire le support de présentation de la phase 8.
