@@ -54,7 +54,8 @@ class Activite
 
         $stmt = $pdo->query(
             'SELECT a.id_activite, a.nom, a.description, a.image, a.tarif_mensuel,
-                    (SELECT COUNT(*) FROM GROUPE g WHERE g.id_activite = a.id_activite) AS nombre_groupes
+                    (SELECT COUNT(*) FROM GROUPE g WHERE g.id_activite = a.id_activite) AS nombre_groupes,
+                    (SELECT COUNT(*) FROM DEMANDE_ADHESION d WHERE d.id_activite = a.id_activite) AS nombre_demandes
              FROM ACTIVITE a
              ORDER BY a.id_activite DESC'
         );

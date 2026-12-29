@@ -106,6 +106,17 @@ class DemandeAdhesion
         return (int) $stmt->fetchColumn();
     }
 
+    // Nombre de demandes (quel que soit leur statut) qui portent sur une activité.
+    public static function compterParActivite(int $idActivite)
+    {
+        global $pdo;
+
+        $stmt = $pdo->prepare('SELECT COUNT(*) FROM DEMANDE_ADHESION WHERE id_activite = ?');
+        $stmt->execute([$idActivite]);
+
+        return (int) $stmt->fetchColumn();
+    }
+
     // Accepte la demande : crée le compte membre et affecte le groupe choisi.
     public static function accepter(int $idDemande, int $idTraitant, int $idGroupe)
     {

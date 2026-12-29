@@ -261,7 +261,7 @@ La section « À propos », accessible depuis le menu, présente le club et son 
 | Gestion des groupes | Création, modification et suppression des groupes inutilisés |
 | Détail d’un groupe | Informations du groupe et liste de ses membres |
 | Gestion des entraînements | Consultation du planning, ajout, modification et annulation des séances |
-| Gestion des cotisations | Consultation des cotisations dues et des règlements enregistrés |
+| Gestion des cotisations | Consultation des cotisations dues et des règlements enregistrés, suppression d’une cotisation |
 | Génération des cotisations du mois | Choix d’une activité, d’un mois et d’une échéance ; création d’une cotisation pour chaque membre actif concerné qui n’en possède pas déjà une |
 | Enregistrement d’un paiement | Passage de la cotisation au statut payé et saisie de la date de paiement |
 | Gestion des annonces | Création, modification et suppression des annonces |

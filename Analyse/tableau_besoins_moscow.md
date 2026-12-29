@@ -65,6 +65,7 @@ Ce tableau recense, pour chaque acteur (Visiteur, Membre, Administrateur), les b
 | Définir un tarif mensuel pour chaque activité | Must have |
 | Générer les cotisations du mois pour les membres actifs d'une activité | Must have |
 | Enregistrer le paiement d'une cotisation | Must have |
+| Supprimer une cotisation | Could have |
 | Publier une annonce | Must have |
 | Modifier une annonce | Should have |
 | Supprimer une annonce | Could have |

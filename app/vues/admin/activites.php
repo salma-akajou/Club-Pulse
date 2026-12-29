@@ -123,7 +123,7 @@ $utilisateur = $donnees['utilisateur'];
                         <i class="bi bi-pencil" aria-hidden="true"></i>
                       </a>
 
-                      <?php if ((int) $activite['nombre_groupes'] === 0): ?>
+                      <?php if ((int) $activite['nombre_groupes'] === 0 && (int) $activite['nombre_demandes'] === 0): ?>
                         <form method="post" onsubmit="return confirm('Supprimer définitivement cette activité ?');">
                           <input type="hidden" name="action" value="supprimer">
                           <input type="hidden" name="id_activite" value="<?= (int) $activite['id_activite'] ?>">
@@ -141,8 +141,8 @@ $utilisateur = $donnees['utilisateur'];
                         <button
                           type="button"
                           class="cp-admin-action-button"
-                          aria-label="Suppression impossible : <?= htmlspecialchars($activite['nom']) ?> possède des groupes"
-                          title="Cette activité possède des groupes"
+                          aria-label="Suppression impossible : <?= htmlspecialchars($activite['nom']) ?> possède des groupes ou des demandes"
+                          title="Cette activité possède des groupes ou a reçu des demandes d’adhésion"
                           disabled
                         >
                           <i class="bi bi-trash" aria-hidden="true"></i>
