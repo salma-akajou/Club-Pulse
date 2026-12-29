@@ -232,7 +232,8 @@ L’administrateur dispose de pages dédiées à la gestion des demandes d’adh
 | Annonces publiques | Liste des annonces accessibles aux visiteurs |
 | Détail d’une annonce | Lecture du contenu d’une annonce publique |
 | Demande d’adhésion | Formulaire pour demander à rejoindre le club |
-| Connexion | Authentification des membres et de l’administrateur, et consultation du statut d’une demande d’adhésion |
+| Statut de ma demande | Consultation de l’état (en attente, acceptée, refusée) d’une demande d’adhésion déposée |
+| Connexion | Authentification des membres et de l’administrateur |
 
 La section « À propos », accessible depuis le menu, présente le club et son fonctionnement directement sur la page d’accueil.
 

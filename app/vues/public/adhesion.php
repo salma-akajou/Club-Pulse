@@ -295,26 +295,5 @@ $pageActuelle = 'adhesion';
   <!-- Menu mobile -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-  <script>
-    // Vérifie que les deux mots de passe saisis sont identiques.
-    const motDePasse = document.getElementById("mot_de_passe");
-    const confirmationMotDePasse = document.getElementById("confirmation_mot_de_passe");
-
-    if (motDePasse && confirmationMotDePasse) {
-      function verifierConfirmation() {
-        if (confirmationMotDePasse.value !== motDePasse.value) {
-          confirmationMotDePasse.setCustomValidity(
-            "Les deux mots de passe doivent être identiques."
-          );
-        } else {
-          confirmationMotDePasse.setCustomValidity("");
-        }
-      }
-
-      motDePasse.addEventListener("input", verifierConfirmation);
-      confirmationMotDePasse.addEventListener("input", verifierConfirmation);
-    }
-  </script>
-
 </body>
 </html>
