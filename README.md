@@ -312,7 +312,6 @@ Les formulaires de modification reprennent les formulaires d’ajout avec les in
 - Requêtes préparées avec PDO.
 - Contrôle des rôles et des droits d’accès.
 - Vérification de l’appartenance des données au membre connecté.
-- Protection des formulaires contre les requêtes non autorisées (CSRF).
 - Échappement des contenus affichés pour prévenir les injections de scripts (XSS).
 - Vérification du type et de la taille des images envoyées par l’administrateur.
 
